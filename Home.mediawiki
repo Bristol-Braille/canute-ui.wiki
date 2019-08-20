@@ -1,7 +1,5 @@
-== Welcome to the Canute 360 wiki! ==
 
-
-=== Canute 360 Customer Support ===
+== Canute 360 Customer Support ==
 
 Contact details for all [[Canute 360 distributors]].
 
@@ -10,7 +8,9 @@ View the [[Canute 360 User Manual]].
 View the [[Canute 360 Frequently Asked Questions]].
 
 
-=== Getting Started Editing a Wiki ===
+
+
+== Getting Started Editing a Wiki ==
 
 Consult the [//meta.wikimedia.org/wiki/Help:Contents User's Guide] for information on using the wiki software.
 
@@ -20,6 +20,7 @@ Consult the [//meta.wikimedia.org/wiki/Help:Contents User's Guide] for informati
 * [//www.mediawiki.org/wiki/Special:MyLanguage/Localisation#Translation_resources Localise MediaWiki for your language]
 
 
-=== Development Documents ===
+
+== Development Documents ==
 
 [[Testing report by TB from 2019 07 24 to 2019 07 30]]
