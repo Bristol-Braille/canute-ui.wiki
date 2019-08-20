@@ -1,3 +1,5 @@
+By @timburg1
+
 All tests were performed between 24/7/2019 and 30/7/2019 and were
 repeated at least twice in order to confirm the described behaviour.
 
