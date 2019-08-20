@@ -1,0 +1,25 @@
+== Welcome to the Canute 360 wiki! ==
+
+
+=== Development Documents ===
+
+[[Testing report by Tim Burgess, from 24/7/2019 and 30/7/2019]]
+
+
+=== Canute 360 Customer Support ===
+
+Contact details for all [[Canute 360 distributors]].
+
+View the [[Canute 360 Manual]].
+
+View the [[Canute 360 Frequently Asked Questions]].
+
+
+=== Getting Started Editing a Wiki ===
+
+Consult the [//meta.wikimedia.org/wiki/Help:Contents User's Guide] for information on using the wiki software.
+
+* [//www.mediawiki.org/wiki/Special:MyLanguage/Manual:Configuration_settings Configuration settings list]
+* [//www.mediawiki.org/wiki/Special:MyLanguage/Manual:FAQ MediaWiki FAQ]
+* [https://lists.wikimedia.org/mailman/listinfo/mediawiki-announce MediaWiki release mailing list]
+* [//www.mediawiki.org/wiki/Special:MyLanguage/Localisation#Translation_resources Localise MediaWiki for your language]
