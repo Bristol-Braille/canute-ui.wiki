@@ -1,11 +1,6 @@
 == Welcome to the Canute 360 wiki! ==
 
 
-=== Development Documents ===
-
-[[Testing report by TB from 2019 07 24 to 2019 07 30]]
-
-
 === Canute 360 Customer Support ===
 
 Contact details for all [[Canute 360 distributors]].
@@ -23,3 +18,8 @@ Consult the [//meta.wikimedia.org/wiki/Help:Contents User's Guide] for informati
 * [//www.mediawiki.org/wiki/Special:MyLanguage/Manual:FAQ MediaWiki FAQ]
 * [https://lists.wikimedia.org/mailman/listinfo/mediawiki-announce MediaWiki release mailing list]
 * [//www.mediawiki.org/wiki/Special:MyLanguage/Localisation#Translation_resources Localise MediaWiki for your language]
+
+
+=== Development Documents ===
+
+[[Testing report by TB from 2019 07 24 to 2019 07 30]]
