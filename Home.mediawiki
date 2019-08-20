@@ -3,7 +3,7 @@
 
 === Development Documents ===
 
-[[Testing report by Tim Burgess, from 24/7/2019 and 30/7/2019]]
+[[Testing report by TB from 2019 07 24 to 2019 07 30]]
 
 
 === Canute 360 Customer Support ===
