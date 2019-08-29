@@ -37,7 +37,10 @@ socket towards the right of the rear panel of Canute, and press the
 small on/off button located immediately to the right of the power socket
 once to turn the unit on. Canute 360 will take around 50 seconds to turn
 on. During this time you will hear, feel, and see each of the nine lines
-of Braille initialising one at a time. Navigation controls
+of Braille initialising one at a time. 
+
+Navigation controls
+-------------------
 
 On the front edge of Canute 360 are three large control buttons. These are
 labelled "back"; "menu", and "forward" in Braille on the top of the
