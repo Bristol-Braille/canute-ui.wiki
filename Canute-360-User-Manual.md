@@ -15,6 +15,8 @@ Bristol Braille Technology is a not for profit community interest
 company, and your purchase will allow us to continue to invest in and
 develop new Braille products to benefit the wider blind community.
 
+Inside the box
+--------------
 
 You will find the following included within the shipping box:
 
