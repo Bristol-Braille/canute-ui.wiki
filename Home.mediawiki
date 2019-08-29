@@ -23,8 +23,3 @@ Consult the [//meta.wikimedia.org/wiki/Help:Contents User's Guide] for informati
 * [https://lists.wikimedia.org/mailman/listinfo/mediawiki-announce MediaWiki release mailing list]
 * [//www.mediawiki.org/wiki/Special:MyLanguage/Localisation#Translation_resources Localise MediaWiki for your language]
 
-
-
-== Development Documents ==
-
-[[Testing report by TB from 2019 07 24 to 2019 07 30]]
