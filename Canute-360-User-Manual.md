@@ -8,13 +8,13 @@ Canute 360 is compatible with \*.BRF and \*.PEF file formats and can
 display Braille text, mathematics, music, or any other six-dot braille
 code.
 
-With Canute, you can read files in Braille, as well as insert, edit, and
+With Canute 360, you can read files in Braille, as well as insert, edit, and
 navigate to bookmarks.
 
 Bristol Braille Technology is a not for profit community interest
 company, and your purchase will allow us to continue to invest in and
 develop new Braille products to benefit the wider blind community.
-Inside the box
+
 
 You will find the following included within the shipping box:
 
@@ -37,7 +37,7 @@ once to turn the unit on. Canute 360 will take around 50 seconds to turn
 on. During this time you will hear, feel, and see each of the nine lines
 of Braille initialising one at a time. Navigation controls
 
-On the front edge of Canute are three large control buttons. These are
+On the front edge of Canute 360 are three large control buttons. These are
 labelled "back"; "menu", and "forward" in Braille on the top of the
 reading surface.
 
@@ -98,7 +98,7 @@ Select "Braille" from the "select output format" menu.
 
 From the "Specify Braille options" menu, you can select your preferred
 language and Braille code settings. Select "Canute 360" from the "Target
-Format" menu to ensure your file is correctly formatted for your Canute.
+Format" menu to ensure your file is correctly formatted for your Canute 360.
 
 Finally, enter your email address in the "Enter email address and submit
 request" form. Click "Submit" to confirm your choices. You will receive
@@ -111,7 +111,7 @@ or performance of any third party Braille translation service.
 Transferring Braille files to Canute 360
 ----------------------------------------
 
-To get a file onto Canute, simply remove the SD card from the side of
+To get a file onto Canute 360, simply remove the SD card from the side of
 the unit when it is turned off. Copy and paste the file onto the SD card
 included. Insert the SD card back into the SD card reader towards the
 centre of the bottom of the left side panel. Turn Canute 360 on, and the
@@ -129,15 +129,15 @@ the USB port on the left side panel of Canute 360.
 Choosing a book from the library
 --------------------------------
 
-Canute is designed with an easy to use Braille user interface. To select
-a file to read on Canute, simply navigate to the library menu:
+Canute 360 is designed with an easy to use Braille user interface. To select
+a file to read on Canute 360, simply navigate to the library menu:
 
 First, press the large menu button in the centre of the front edge below
 the reading surface. The main menu will load, one line of Braille at a
 time, from top to bottom. The entire page will take around 10 seconds to
 display.
 
-As with all menus on Canute, options are selected using the triangular
+As with all menus on Canute 360, options are selected using the triangular
 line select buttons. To select an item from a menu, press the triangular
 line select button immediately to the left of that line of Braille.
 
@@ -168,7 +168,7 @@ Moving within a file
 --------------------
 
 To move within a file, use the three large control buttons on the front
-panel of Canute.
+panel of Canute 360.
 
 Press the large forward button to the right of centre on the front panel
 to move forward one page within a file.
@@ -183,7 +183,7 @@ From the main menu, you can insert a bookmark at the current page,
 return to a bookmark that was previously placed within a file, or
 navigate to a given page within a book.
 
-As with all menus on Canute, to select an item from the main menu, press
+As with all menus on Canute 360, to select an item from the main menu, press
 the triangular line select button immediately to the left of the menu
 item on the reading surface.
 
@@ -202,7 +202,7 @@ was read.
 To place a new bookmark at the current page in a file, return to a
 bookmark previously placed within a file, or navigate to a given page
 within a book, first navigate to the in-book menu by pressing the large
-menu button on the front panel of Canute.
+menu button on the front panel of Canute 360.
 
 Bookmarks
 ---------
@@ -229,7 +229,7 @@ You can change the system language or Braille code (for example to
 switch between contracted and un-contracted Braille) from the system
 menu. Please note this will only change the language and code within the
 menus, help file, and manuals; not the language or code in any books on
-Canute.
+Canute 360.
 
 To access the system menu, first access the main menu by pressing the
 large menu button in the centre of the front edge of Canute 360. Then,
@@ -249,7 +249,7 @@ the right of the power socket on the back panel. You will hear, see and
 feel each line of the display reset, and drop down into the display.
 After a few seconds the top line of the display will refresh to show
 "PLEASE WAIT" (please wait). After around ten seconds, this will
-disappear. It is now safe to remove the power supply from Canute
+disappear. It is now safe to remove the power supply from Canute 360.
 
 Updating your Canute software
 -----------------------------
