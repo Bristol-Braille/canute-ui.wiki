@@ -253,7 +253,7 @@ To safely turn off your Canute 360, press the power button located to
 the right of the power socket on the back panel. You will hear, see and
 feel each line of the display reset, and drop down into the display.
 After a few seconds the top line of the display will refresh to show
-"PLEASE WAIT..." (⠏⠇⠑⠁⠎⠑ ⠺⠁⠊⠞⠲⠲⠲). After around ten seconds, this will
+"PLEASE WAIT..." (⠠⠏⠇⠑⠁⠎⠑ ⠺⠁⠊⠞⠲⠲⠲). After around ten seconds, this will
 disappear. It is now safe to remove the power supply from Canute 360.
 
 Updating your Canute software
