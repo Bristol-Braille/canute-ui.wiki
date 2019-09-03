@@ -23,6 +23,6 @@ We do not currently have an API available for developers, but again, this is som
 
 We are not currently seeking beta testers for Canute 360. If you want to try Canute 360 we regularly demonstrate at major events around the UK and around the world.  If you are located outside the UK, please contact your local distributor for information on testing and demonstrations. You can find a full list of Canute 360 distributors at https://tinyurl.com/canute-distributors. 
 
-## How can I keep up to date with the latest updates 
+## How can I keep up to date with the latest news
 
-You can sign up for our mailing list at www.bristolbraille.co.uk 
+You can sign up for our mailing list at www.bristolbraille.co.uk. You can also follow us on twitter, our handle is @bristol_braille 
