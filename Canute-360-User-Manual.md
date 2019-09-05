@@ -43,7 +43,7 @@ Navigation controls
 -------------------
 
 On the front edge of Canute 360 are three large control buttons. These are
-labelled "back"; "menu", and "forward" in Braille on the top of the
+labelled "back" (`⠃⠁⠉⠅`); "menu" (`⠍⠢⠥`), and "forward" (`⠿⠺⠜⠙`) in Braille on the top of the
 reading surface.
 
 Directly to the left of each line of Braille is a triangular line select
@@ -51,10 +51,10 @@ button. These are labelled with numbers one through to nine in Braille;
 corresponding to the adjacent line on the display.
 
 Immediately above the first triangular line select button is a circular
-"help" button. This is labelled "H" in Braille.
+"help" button. This is labelled "H" (`⠓`) in Braille.
 
 Immediately below the last triangular line select button is a square
-button, labelled "0" in Braille.
+button, labelled "0" (`⠚`) in Braille.
 
 Getting files onto your Canute 360
 ----------------------------------
