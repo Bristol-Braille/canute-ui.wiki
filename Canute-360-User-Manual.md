@@ -146,7 +146,7 @@ As with all menus on Canute 360, options are selected using the triangular
 line select buttons. To select an item from a menu, press the triangular
 line select button immediately to the left of that line of Braille.
 
-On the main menu, "VIEW LIBRARY MENU" is displayed towards the bottom of
+On the main menu, "VIEW LIBRARY MENU" (`⠧⠊⠑⠺  ⠇⠊⠃⠗⠁⠗⠽  ⠍⠑⠝⠥`) is displayed towards the bottom of
 the reading surface. Press the line select button immediately to the
 left of the menu option to select it. The library menu will load, one
 line of Braille at a time, from top to bottom. The entire page will take
@@ -193,7 +193,7 @@ the triangular line select button immediately to the left of the menu
 item on the reading surface.
 
 To navigate to a page within the file, press the line select button
-immediately to the left of "GO TO PAGE" on the reading surface. A help
+immediately to the left of "GO TO PAGE" (`⠛⠕  ⠞⠕  ⠏⠁⠛⠑`) on the reading surface. A help
 page will appear on the reading surface. To enter a page number, use the
 triangular line select keys and the square zero button located to the
 left of the reading surface.
