@@ -213,7 +213,7 @@ Bookmarks
 ---------
 
 To insert a bookmark, press the line select button immediately to the
-left of "INSERT BOOKMARK AT CURRENT PAGE"
+left of "INSERT BOOKMARK AT CURRENT PAGE" (`⠊⠝⠎⠑⠗⠞  ⠃⠕⠕⠅⠍⠁⠗⠅  ⠁⠞  ⠉⠥⠗⠗⠑⠝⠞  ⠏⠁⠛⠑`)
 
 A bookmark will be inserted at the current page.
 
@@ -224,7 +224,7 @@ A list of bookmarks in a file will display on the reading surface. Use
 the triangular line select buttons to select a bookmark. Canute 360 will
 then display the selected page in the book.
 
-From the bookmark menu, it is also possible to select "START OF BOOK" (⠎⠁⠗⠞  ⠕⠋  ⠃⠕⠕⠅`)   or
+From the bookmark menu, it is also possible to select "START OF BOOK" (`⠎⠁⠗⠞  ⠕⠋  ⠃⠕⠕⠅`)   or
 "END OF BOOK" (`⠑⠝⠙  ⠕⠋  ⠃⠕⠕⠅`) to navigate to the beginning or end of a book using the
 line select button immediately to the left of these options.
 
