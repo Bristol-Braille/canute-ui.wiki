@@ -240,7 +240,7 @@ To access the system menu, first access the main menu by pressing the
 large menu button in the centre of the front edge of Canute 360. Then,
 press the line select button immediately to the left of “VIEW SYSTEM
 MENU” to access the system menu. Press the line select button
-immediately to the left of “SELECT LANGUAGE” to access the language
+immediately to the left of “SELECT LANGUAGE” (`⠎⠑⠇⠑⠉⠞  ⠇⠁⠝⠛⠥⠁⠛⠑) to access the language
 selection menu. You can then select a language or Braille code using the
 triangular line select button immediately to the left of your chosen
 language or code. Press the forward button once to confirm your
