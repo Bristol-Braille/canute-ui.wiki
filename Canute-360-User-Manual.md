@@ -43,7 +43,7 @@ Your Canute 360 has a nine-line, 360 cell Braille display on its top surface. At
 
 In the centre of the top surface, beneath the final line of the Braille display you will find "BACK" (`⠃⠁⠉⠅`); "MENU" (`⠍⠢⠥`) and "FORWARD" (`⠿⠺⠜⠙`) labels. On the front surface of Canute 360, you will find the back, menu and forward navigation buttons. 
 
-On the left side panel, you will find several peripheral ports. From the front, you will find an HDMI port and a 3.5mm audio-out jack, which is not currently functional. The SD card slot is at the bottom of the left side panel, in the centre. Towards the rear of the left side panel, you will find two standard USB ports and a USB-B port, which is not currently functional. 
+On the left side panel, you will find several peripheral ports. From the front, you will find an HDMI port and a 3.5mm audio-out jack. The 3.5mm jack is not currently functional. The SD card slot is at the bottom of the left side panel, in the centre. Towards the rear of the left side panel, you will find two standard USB ports and a USB-B port. The USB-B port is not currently functional. 
 
 At the right-hand side of the rear panel, you will find the power on/off button, which is proud of the surface. Immediately to the left of the power on/off button is the power socket. 
 
