@@ -14,9 +14,9 @@ Canute 360 can only open .BRF and .PEF Braille files.  Print source files can be
 
 Canute 360 is not currently compatible with screen-reader software Braille output. This is a feature that we are actively looking into adding in future, however we are not currently able to give a timetable for development of these features. 
 
-## Is an API available for Canute 360 
+## Is an API available for developers 
 
-We do not currently have an API available for developers, but this is something we are developing. Watch this space.
+We do not currently have an API available for Canute 360, but this is something we are developing. Watch this space.
 
 
 ## How can I become a tester for Canute 360 
