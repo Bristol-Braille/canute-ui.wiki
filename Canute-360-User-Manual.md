@@ -37,9 +37,9 @@ Within this user manual, where text displayed in Braile by Canute 360 is referen
 Physical description
 --------------------
 
-Your Canute 360 should be placed flat on the table in front of you. The three large control buttons on the front panel of the unit (labelled "BACK"; "MENU" and "FORWARD") should be facing towards you. 
+Your Canute 360 should be placed flat on the table in front of you. The three large control buttons on the front panel of the unit (labelled "BACK" (`⠃⠁⠉⠅`) ; "MENU" (`⠍⠢⠥`) and "FORWARD" (`⠿⠺⠜⠙`) should be facing towards you. 
 
-Your Canute 360 has a nine-line, 360 cell Braille display on its top surface. At the top left-hand corner of the top surface, you will find a circular button, labelled "H". Directly beneath this button, you will find nine triangular buttons, labelled "1" through "9", and one square button labelled "0". At the top right-hand corner of the top surface, you will find a "BBT  CANUTE 360" label. 
+Your Canute 360 has a nine-line, 360 cell Braille display on its top surface. At the top left-hand corner of the top surface, you will find a circular button, labelled "H". Directly beneath this button, you will find nine triangular buttons, labelled "1" through "9", and one square button labelled "0". At the top right-hand corner of the top surface, you will find a "BBT  CANUTE 360" (`⠄⠄⠃⠃⠞  ⠄⠉⠁⠝⠥⠞⠑  ⠼⠉⠋⠚`) label. 
 
 In the centre of the top surface, beneath the final line of the Braille display you will find "BACK"; "MENU" and "FORWARD" labels. On the front surface of Canute 360, you will find the back, menu and forward navigation buttons. 
 
