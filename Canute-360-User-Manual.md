@@ -43,7 +43,7 @@ Navigation controls
 -------------------
 
 On the front edge of Canute 360 are three large control buttons. These are
-labelled "back" (`⠃⠁⠉⠅`); "menu" (`⠍⠢⠥`), and "forward" (`⠿⠺⠜⠙`) in Braille on the top of the
+labelled "BACK" (`⠃⠁⠉⠅`); "MENU" (`⠍⠢⠥`), and "FOWARD" (`⠿⠺⠜⠙`) in Braille on the top of the
 reading surface.
 
 Directly to the left of each line of Braille is a triangular line select
