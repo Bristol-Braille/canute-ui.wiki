@@ -61,8 +61,10 @@ Getting files onto your Canute 360
 
 Your Canute 360 is compatible with both \*.BRF and \*.PEF files. For
 best results, we recommend using a \*.BRF file, formatted for a page
-length of nine lines, and a width of 40 characters per page. Translating
-print files into Braille
+length of nine lines, and a width of 40 characters per page. 
+
+Translating print files into Braille
+------------------------------------
 
 A number of software packages and online services can translate a print
 document into a Braille file, which can be read on your Canute.
