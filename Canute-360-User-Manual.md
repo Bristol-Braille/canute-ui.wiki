@@ -273,7 +273,7 @@ software updates for Canute 360, to fix any issues; improve performance,
 or add additional features.
 
 Each update will come with installation instructions. To install an
-update, you will require a clean USB stick or FAT-32 SD card. Most smaller capacity SD cards will be FAT-32 format. For full installation instructions, consult the readme document packaged with your software
+update, you will require a clean USB stick or FAT32 format SD card. Most smaller capacity SD cards will be FAT32 format. For full installation instructions, consult the readme document packaged with your software
 update.
 
 Support
