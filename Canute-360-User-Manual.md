@@ -31,7 +31,9 @@ damaged.
 Document Conventions 
 --------------------
 
-Within this user manual, where text displayed in Braile by Canute 360 is referenced, it is rendered in ALL CAPITALS inside quotation marks and followed by a representation of the Braille in simbraille font, for example, "VIEW LIBRARY MENU" (`⠧⠊⠑⠺  ⠇⠊⠃⠗⠁⠗⠽  ⠍⠑⠝⠥`).
+Within this user manual, where text displayed in Braile by Canute 360 is referenced, it is rendered in all capitals inside quotation marks and followed by a representation of the Braille in simbraille font, for example, "VIEW LIBRARY MENU" (`⠧⠊⠑⠺  ⠇⠊⠃⠗⠁⠗⠽  ⠍⠑⠝⠥`).
+
+
 
 Getting started
 ---------------
