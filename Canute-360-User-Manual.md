@@ -39,9 +39,9 @@ Physical description
 
 Your Canute 360 should be placed flat on the table in front of you. The three large control buttons on the front panel of the unit (labelled "BACK" (`⠃⠁⠉⠅`) ; "MENU" (`⠍⠢⠥`) and "FORWARD" (`⠿⠺⠜⠙`) should be facing towards you. 
 
-Your Canute 360 has a nine-line, 360 cell Braille display on its top surface. At the top left-hand corner of the top surface, you will find a circular button, labelled "H". Directly beneath this button, you will find nine triangular buttons, labelled "1" through "9", and one square button labelled "0". At the top right-hand corner of the top surface, you will find a "BBT  CANUTE 360" (`⠄⠄⠃⠃⠞  ⠄⠉⠁⠝⠥⠞⠑  ⠼⠉⠋⠚`) label. 
+Your Canute 360 has a nine-line, 360 cell Braille display on its top surface. At the top left-hand corner of the top surface, you will find a circular button, labelled "H" (`⠓`). Directly beneath this button, you will find nine triangular buttons, labelled "1" (`⠼⠁`) through "9" (`⠼⠊`), and one square button labelled "0" (`⠼⠚`). At the top right-hand corner of the top surface, you will find a "BBT  CANUTE 360" (`⠄⠄⠃⠃⠞  ⠄⠉⠁⠝⠥⠞⠑  ⠼⠉⠋⠚`) label. 
 
-In the centre of the top surface, beneath the final line of the Braille display you will find "BACK"; "MENU" and "FORWARD" labels. On the front surface of Canute 360, you will find the back, menu and forward navigation buttons. 
+In the centre of the top surface, beneath the final line of the Braille display you will find "BACK" (`⠃⠁⠉⠅`); "MENU" (`⠍⠢⠥`) and "FORWARD" (`⠿⠺⠜⠙`) labels. On the front surface of Canute 360, you will find the back, menu and forward navigation buttons. 
 
 On the left side panel, you will find several peripheral ports. From the front, you will find an HDMI port and a 3.5mm audio-out jack, which is not currently functional. The SD card slot is at the bottom of the left side panel, in the centre. Towards the rear of the left side panel, you will find two standard USB ports and a USB-B port, which is not currently functional. 
 
