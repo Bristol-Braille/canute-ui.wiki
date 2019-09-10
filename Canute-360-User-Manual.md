@@ -241,6 +241,7 @@ From the bookmark menu, it is also possible to select "START OF BOOK" (`⠎⠁�
 line select button immediately to the left of these options.
 
 Changing language or Braille code
+---------------------------------
 
 You can change the system language or Braille code (for example to
 switch between contracted and un-contracted Braille) from the system
