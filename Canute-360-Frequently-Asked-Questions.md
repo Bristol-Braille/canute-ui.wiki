@@ -16,7 +16,7 @@ Canute 360 is not currently compatible with screen-reader software Braille outpu
 
 ## Is an API available for Canute 360 
 
-We do not currently have an API available for developers, but again, this is something we are actively looking into developing. Watch this space.
+We do not currently have an API available for developers, but this is something we are developing. Watch this space.
 
 
 ## How can I become a tester for Canute 360 
