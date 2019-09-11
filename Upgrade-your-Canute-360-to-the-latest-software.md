@@ -19,7 +19,7 @@ Links
 
 http://bristolbraille.co.uk/upgrades/20190911_canute_360_upgrade/README.txt
 
-http://bristolbraille.co.uk/upgrades/20190911_canute_360_upgrade/system-v1.3.13.squashfs
+http://bristolbraille.co.uk/upgrades/20190911_canute_360_upgrade/system-v1.3.14.squashfs
 
 http://bristolbraille.co.uk/upgrades/20190911_canute_360_upgrade/sysupgrade
 
