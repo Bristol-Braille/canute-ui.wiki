@@ -1,11 +1,15 @@
-20190906 Canute 360 upgrade
+20190911 Canute 360 upgrade
 =======================================
 
 
 Notes: READ BEFORE USING UPGRADE!
 ---------------------------------------
 
-This includes improvements to book loading on the Canute 360. After upgrading you will notice that the Canute no longer hangs when the machine has many 'large' books (i.e. novel length and above).
+DO NOT APPLY THIS TO AN OLD PROTOTYPE CANUTE! Doing so will brick the machine. This is only intended for the production Canute 360. If in any doubt email enquiries@bristolbraille.co.uk or phone +44 (0)117 325 3022.
+
+This upgrade improves book loading on the Canute 360. After upgrading you will notice that the Canute will smoothly load books, even if there are hundreds of books each thousands of pages long.
+
+There are also bug fixes for incorrect page counts and the bookmark menu help text has been restored.
 
 Please apply this upgrade to one machine first (to test whether it works) before rolling it out to others.
 
@@ -13,11 +17,11 @@ Please apply this upgrade to one machine first (to test whether it works) before
 Links
 ---------------------------------------
 
-http://bristolbraille.co.uk/upgrades/20190906_canute_360_upgrade/README.txt
+http://bristolbraille.co.uk/upgrades/20190911_canute_360_upgrade/README.txt
 
-http://bristolbraille.co.uk/upgrades/20190906_canute_360_upgrade/system-v1.3.13.squashfs
+http://bristolbraille.co.uk/upgrades/20190911_canute_360_upgrade/system-v1.3.13.squashfs
 
-http://bristolbraille.co.uk/upgrades/20190906_canute_360_upgrade/sysupgrade
+http://bristolbraille.co.uk/upgrades/20190911_canute_360_upgrade/sysupgrade
 
 
 Instructions
@@ -25,7 +29,7 @@ Instructions
 
 Download the files above to your local PC.
 
-The three files are titled 'README.txt', 'sysupgrade' and 'system-v1.3.13.squashfs'. 
+The three files are titled 'README.txt', 'sysupgrade' and 'system-v1.3.14.squashfs' (total of ~345MiB).
 
 Copy the latter two onto a FAT32 formated USB stick or SD card. If in doubt use a small-volume USB stick as these are most likely to be formatted as FAT32.
 
