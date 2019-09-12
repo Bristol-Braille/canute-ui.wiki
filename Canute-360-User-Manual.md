@@ -291,11 +291,18 @@ After a few seconds the top line of the display will refresh to show
 "PLEASE WAIT..." (`⠠⠏⠇⠑⠁⠎⠑  ⠺⠁⠊⠞⠲⠲⠲`). After around ten seconds, this will
 disappear. It is now safe to remove the power supply from Canute 360.
 
+Caring for your Canute 360
+--------------------------
+
+Your Canute 360 does not contain any user serviceable parts. The base panel and side plates should only be removed or opened by a qualified service engineer. 
+
+
+
 Updating your Canute software
 -----------------------------
 
 From time to time, Bristol Braille Technology may make available
-software updates for Canute 360, to fix any issues; improve performance,
+software updates for Canute 360 to fix any issues; improve performance,
 or add additional features.
 
 Each update will come with installation instructions. To install an
