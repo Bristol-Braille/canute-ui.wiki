@@ -158,7 +158,7 @@ Choosing a book from the library
 --------------------------------
 
 Canute 360 is designed with an easy to use Braille user interface. To select
-a file to read on Canute 360, simply navigate to the library menu:
+a file to read on Canute 360, navigate to the library menu.
 
 First, press the large menu button in the centre of the front edge below
 the reading surface. The main menu will load, one line of Braille at a
@@ -191,6 +191,8 @@ move back one page in the library menu.
 
 Once a file is selected, it will load one line at a time, taking around
 10 seconds to load the whole page.
+
+When you are viewing the library menu, pressing the large menu button or line select key 1 will return you to the last book you were reading. 
 
 Moving within a file
 --------------------
