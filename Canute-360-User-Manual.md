@@ -298,7 +298,9 @@ Caring for your Canute 360
 
 Your Canute 360 does not contain any user serviceable parts. The base panel and side plates should only be removed or opened by a qualified service engineer. 
 
+You can clean the front and sides of your Canute using a damp, but not wet, lint-free cloth. Bristol Braille Technology recommends cleaning your Canute at least once a month. 
 
+If you store your Canute inside the shipping box, you may notice a powdery white residue building up on the front and side panels. This is normal, does not affect operation, and can be removed by wiping with a damp (but not wet) lint-free cloth. 
 
 Updating your Canute software
 -----------------------------
