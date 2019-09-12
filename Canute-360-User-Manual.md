@@ -192,7 +192,7 @@ move back one page in the library menu.
 Once a file is selected, it will load one line at a time, taking around
 10 seconds to load the whole page.
 
-When you are viewing the library menu, pressing the large menu button or line select key 1 will return you to the last book you were reading. 
+To return to the last book you were reading from the library menu, press either the large menu button or line select button one. 
 
 Moving within a file
 --------------------
