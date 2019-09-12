@@ -11,7 +11,7 @@ code.
 With Canute 360, you can read files in Braille, as well as insert, edit, and
 navigate to bookmarks.
 
-You can also plug in a standard monitor using the HDMI port to view the text displaying on Canute both in Braille-ASCII and using a simbraille font. 
+You can also plug in a standard computer monitor using the HDMI port to view the text displaying on Canute both in Braille-ASCII and using a simbraille font. 
 
 Bristol Braille Technology is a not for profit community interest
 company, and your purchase will allow us to continue to invest in and
