@@ -33,6 +33,8 @@ Document Conventions
 
 Within this user manual, where text displayed in Braile by Canute 360 is referenced, it is rendered in all capitals inside quotation marks and followed by a representation of the Braille in simbraille font, for example, "VIEW LIBRARY MENU" (`⠧⠊⠑⠺  ⠇⠊⠃⠗⠁⠗⠽  ⠍⠑⠝⠥`).
 
+Please note that most Braille examples in this manual are represented in grade one English Braille. If the system Braille code is set to UEB grade two they will look slightly different. The exception is where grade two is used by Canute 360 as default, for example on the "MENU" (`⠍⠢⠥`) and "FORWARD" (`⠿⠺⠜⠙`) button labels. 
+
 
 Physical description
 --------------------
