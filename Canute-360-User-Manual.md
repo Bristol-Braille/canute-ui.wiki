@@ -1,21 +1,15 @@
 Introduction
 ------------
 
-Thank you for purchasing Canute 360 from Bristol Braille Technology, the
-world's first multi-line Braille e-reader. Canute 360 features a
-nine-line display, with each line comprised of forty cells of Braille.
-Canute 360 is compatible with \*.BRF and \*.PEF file formats and can
-display Braille text, mathematics, music, or any other six-dot braille
-code.
+Thank you for purchasing Canute 360 from Bristol Braille Technology, the world's first multi-line Braille e-reader. 
 
-With Canute 360, you can read files in Braille, as well as insert, edit, and
-navigate to bookmarks.
+Canute 360 features a nine-line display, with each line comprised of forty cells of Braille. Canute 360 is compatible with *.BRF and *.PEF file formats and can display Braille text, mathematics, music, or any other six-dot braille code.
 
-You can also plug in a standard computer monitor using the HDMI port to view the text displaying on Canute both in Braille-ASCII and using a simbraille font. 
+With Canute 360, you can read files in Braille, as well as insert, edit, and navigate to bookmarks.
 
-Bristol Braille Technology is a not for profit community interest
-company, and your purchase will allow us to continue to invest in and
-develop new Braille products to benefit the wider blind community.
+You can also plug in a standard computer monitor using the HDMI port to view the text displaying on Canute both in Braille-ASCII and using a simbraille font.
+
+Bristol Braille Technology is a not for profit community interest company. Your purchase will allow us to continue to invest in and develop new Braille products to benefit the wider blind community.
 
 Inside the box
 --------------
