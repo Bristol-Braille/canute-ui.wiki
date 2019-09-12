@@ -279,6 +279,8 @@ selection.
 Monitor output
 --------------
 
+You can view text displayed by Canute in both simbraille and in Braille-ASCII using a standard computer monitor. Simply plug your monitor into the HDMI port towards the front of the left side panel. The Braille-ASCII will display in a green font, and the simbraille will display below in a white font. 
+
 Shutdown
 --------
 
