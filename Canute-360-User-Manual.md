@@ -53,6 +53,8 @@ At the right-hand side of the rear panel, you will find the power on/off button,
 
 There are no controls or sockets on the right-hand side panel of your Canute 360. 
 
+Your Canute 360 does not contain any user serviceable parts. The base panel and side plates should only be removed or opened by a qualified service engineer.
+
 Getting started
 ---------------
 
