@@ -276,6 +276,9 @@ triangular line select button immediately to the left of your chosen
 language or code. Press the forward button once to confirm your
 selection.
 
+Monitor output
+--------------
+
 Shutdown
 --------
 
