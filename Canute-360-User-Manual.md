@@ -7,7 +7,7 @@ Canute 360 features a nine-line display, with each line comprised of forty cells
 
 With Canute 360, you can read files in Braille, as well as insert, edit, and navigate to bookmarks.
 
-You can also plug in a standard computer monitor using the HDMI port to view the text displaying on Canute both in Braille-ASCII and using a simbraille font.
+You can also plug in a standard computer monitor using the HDMI port to view the text displaying on Canute 360 both in Braille-ASCII and using a simbraille font.
 
 Bristol Braille Technology is a not for profit community interest company. Your purchase will allow us to continue to invest in and develop new Braille products to benefit the wider blind community.
 
@@ -37,7 +37,9 @@ Physical description
 
 Your Canute 360 should be placed flat on the table in front of you. The three large control buttons on the front panel of the unit (labelled "BACK" (`⠃⠁⠉⠅`) ; "MENU" (`⠍⠢⠥`) and "FORWARD" (`⠿⠺⠜⠙`) should be facing towards you. 
 
-Your Canute 360 has a nine-line, 360 cell Braille display on its top surface. At the top left-hand corner of the top surface, you will find a circular button, labelled "H" (`⠓`). Directly beneath this button, you will find nine triangular buttons, labelled "1" (`⠼⠁`) through "9" (`⠼⠊`), and one square button labelled "0" (`⠼⠚`). At the top right-hand corner of the top surface, you will find a "BBT  CANUTE 360" (`⠄⠄⠃⠃⠞  ⠄⠉⠁⠝⠥⠞⠑  ⠼⠉⠋⠚`) label. 
+Your Canute 360 has a nine-line, 360 cell Braille display on its top surface. 
+
+At the top left-hand corner of the top surface, you will find a circular button, labelled "H" (`⠓`). Directly beneath this button, you will find nine triangular buttons, labelled "1" (`⠼⠁`) through "9" (`⠼⠊`), and one square button labelled "0" (`⠼⠚`). At the top right-hand corner of the top surface, you will find a "BBT  CANUTE 360" (`⠄⠄⠃⠃⠞  ⠄⠉⠁⠝⠥⠞⠑  ⠼⠉⠋⠚`) label. 
 
 In the centre of the top surface, beneath the final line of the Braille display you will find "BACK" (`⠃⠁⠉⠅`); "MENU" (`⠍⠢⠥`) and "FORWARD" (`⠿⠺⠜⠙`) labels. On the front surface of Canute 360, you will find the back, menu and forward navigation buttons. 
 
@@ -54,7 +56,7 @@ Getting started
 
 Place Canute 360 on a flat surface, with the three large control buttons
 on the front panel facing towards you. Insert the power supply into the
-socket towards the right of the rear panel of Canute, and press the
+socket towards the right of the rear panel of Canute 360, and press the
 small on/off button located immediately to the right of the power socket
 once to turn the unit on. 
 
@@ -140,9 +142,7 @@ or performance of any third party Braille translation service.
 Transferring Braille files to Canute 360
 ----------------------------------------
 
-To get a file onto Canute 360, simply remove the SD card from the side of
-the unit when it is turned off. Copy and paste the file onto the SD card
-included. Insert the SD card back into the SD card reader towards the
+To get a file onto Canute 360, you will need an SD card. Copy and paste the file onto the SD card. Insert the SD card back into the SD card reader towards the
 centre of the bottom of the left side panel. Turn Canute 360 on, and the
 file will appear in the library menu.
 
@@ -154,6 +154,8 @@ are arranged in the menu first numerically, and then alphabetically.
 You can also use a standard USB memory stick to get files onto Canute
 360. Copy and paste the file onto the memory stick, and insert it into
 the USB port on the left side panel of Canute 360.
+
+You may notice a file called "book_name.brf.txt" on the SD card or USB stick. This file is used for storing bookmarks and page information. You should not delete this file, or you will delete any bookmarks stored within it. 
 
 Choosing a book from the library
 --------------------------------
