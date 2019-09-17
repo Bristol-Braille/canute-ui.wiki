@@ -239,9 +239,8 @@ was read.
 Bookmarks
 ---------
 
-To place a new bookmark at the current page in a file, return to a
-bookmark previously placed within a file, or navigate to a given page
-within a book, first navigate to the in-book menu by pressing the large
+To place a new bookmark at the current page in a file or return to a
+bookmark previously placed within a file, first navigate to the in-book menu by pressing the large
 menu button on the front panel of Canute 360.
 
 To insert a bookmark, press the line select button immediately to the
