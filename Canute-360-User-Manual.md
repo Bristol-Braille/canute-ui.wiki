@@ -234,13 +234,15 @@ and down to confirm the selection. Press the forward button to navigate
 to the selected page, or the back button to return to the last page that
 was read.
 
+
+
+Bookmarks
+---------
+
 To place a new bookmark at the current page in a file, return to a
 bookmark previously placed within a file, or navigate to a given page
 within a book, first navigate to the in-book menu by pressing the large
 menu button on the front panel of Canute 360.
-
-Bookmarks
----------
 
 To insert a bookmark, press the line select button immediately to the
 left of "INSERT BOOKMARK AT CURRENT PAGE" (`⠊⠝⠎⠑⠗⠞  ⠃⠕⠕⠅⠍⠁⠗⠅  ⠁⠞  ⠉⠥⠗⠗⠑⠝⠞  ⠏⠁⠛⠑`)
