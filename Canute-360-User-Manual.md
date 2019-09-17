@@ -3,7 +3,7 @@ Introduction
 
 Thank you for purchasing Canute 360 from Bristol Braille Technology, the world's first multi-line Braille e-reader. 
 
-Canute 360 features a nine-line display, with each line comprised of forty cells of Braille. Canute 360 is compatible with *.BRF and *.PEF file formats and can display Braille text, mathematics, music, or any other six-dot braille code.
+Canute 360 features a nine-line display, with each line comprised of 40 cells of Braille. Canute 360 is compatible with *.BRF and *.PEF file formats and can display Braille text, mathematics, music, or any other six-dot braille code.
 
 With Canute 360, you can read files in Braille, as well as insert, edit, and navigate to bookmarks.
 
@@ -29,7 +29,7 @@ Document Conventions
 
 Within this user manual, where text displayed in Braille by Canute 360 is referenced, it is rendered in all capitals inside quotation marks and followed by a representation of the Braille, for example, "VIEW LIBRARY MENU" (`⠧⠊⠑⠺  ⠇⠊⠃⠗⠁⠗⠽  ⠍⠑⠝⠥`).
 
-Please note that most Braille examples in this manual are represented in grade two English Braille. If the system Braille code is set to UEB grade one they will look slightly different. 
+Please note that most Braille examples in this manual are represented in grade one English Braille. These will change depending on the language and code selection in the system menu. 
 
 
 
@@ -49,6 +49,8 @@ On the left side panel, you will find several peripheral ports. From the front, 
 At the right-hand side of the rear panel, you will find the power on/off button, which is proud of the surface. Immediately to the left of the power on/off button is the power socket. 
 
 There are no controls or sockets on the right-hand side panel of your Canute 360. 
+
+During operation, your Canute 360 will make a quiet ticking noise. This is perfectly normal. 
 
 Your Canute 360 does not contain any user-serviceable parts. The base panel and side plates should only be opened or removed by a qualified service engineer.
 
@@ -84,7 +86,7 @@ button, labelled "0" (`⠚`) in Braille.
 Getting files onto your Canute 360
 ----------------------------------
 
-Your Canute 360 is compatible with both \*.BRF and \*.PEF files. For
+Your Canute 360 is compatible with both \*.BRF (Braille Ready Format) and \*.PEF (Portable Embosser Format) files. For
 best results, we recommend using a \*.BRF file, formatted for a page
 length of nine lines, and a width of 40 characters per page. 
 
@@ -104,7 +106,7 @@ documents into BRF format. BrailleBlaster™ from the American Printing
 House for the blind is a free programme for preparing documents to be
 read on Canute 360. Braille Blaster is available for Windows, Mac and
 Linux users. You should ensure that Braille output is set to produce a
-document with nine lines per page, with a line width of forty
+document with nine lines per page, with a line width of 40
 characters. You can find more information, and download Braille Blaster
 from <https://www.brailleblaster.org>
 
