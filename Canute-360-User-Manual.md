@@ -7,7 +7,7 @@ Canute 360 features a nine-line display, with each line comprised of forty cells
 
 With Canute 360, you can read files in Braille, as well as insert, edit, and navigate to bookmarks.
 
-You can also plug in a standard computer monitor using the HDMI port to view the text displaying on Canute 360 both in Braille-ASCII and ~~using a simbraille font.~~  **No, just "in both SimBraille and braille."**
+You can also plug in a standard computer monitor using the HDMI port to view the text displaying on Canute 360 in both SimBraille and Braille. 
 
 Bristol Braille Technology is a not for profit community interest company. Your purchase will allow us to continue to invest in and develop new Braille products to benefit the wider blind community.
 
@@ -27,15 +27,10 @@ damaged.
 Document Conventions 
 --------------------
 
-Within this user manual, where text displayed in ~~Braile~~ "braille" is not capitalised AIUI.
-by Canute 360 is referenced, it is rendered in all capitals inside quotation marks and followed by ~~a representation of the Braille in simbraille font~~ **no, there's no such thing as a SimBraille font**
-, for example, "VIEW LIBRARY MENU" (`⠧⠊⠑⠺  ⠇⠊⠃⠗⠁⠗⠽  ⠍⠑⠝⠥`).
+Within this user manual, where text displayed in Braille by Canute 360 is referenced, it is rendered in all capitals inside quotation marks and followed by a representation of the Braille, for example, "VIEW LIBRARY MENU" (`⠧⠊⠑⠺  ⠇⠊⠃⠗⠁⠗⠽  ⠍⠑⠝⠥`).
 
-Please note that most Braille examples in this manual are represented in grade one English Braille. If the system Braille code is set to UEB grade two they will look slightly different. ~~The exception is where grade two is used by Canute 360 as default~~
+Please note that most Braille examples in this manual are represented in grade two English Braille. If the system Braille code is set to UEB grade one they will look slightly different. 
 
-**The default is grade two, as ordered by Ed.**
-
-, for example on the "MENU" (`⠍⠢⠥`) and "FORWARD" (`⠿⠺⠜⠙`) button labels. 
 
 
 Physical description
@@ -49,7 +44,7 @@ At the top left-hand corner of the top surface, you will find a circular button,
 
 In the centre of the top surface, beneath the final line of the Braille display you will find "BACK" (`⠃⠁⠉⠅`); "MENU" (`⠍⠢⠥`) and "FORWARD" (`⠿⠺⠜⠙`) labels. On the front surface of Canute 360, you will find the back, menu and forward navigation buttons. 
 
-On the left side panel, you will find several peripheral ports. From the front, you will find an HDMI port and a 3.5mm audio-out jack. The 3.5mm jack is not currently ~~functional~~ **supported**. The SD card slot is at the bottom of the left side panel, in the centre. Towards the rear of the left side panel, you will find two standard USB ports and a USB-B port. The USB-B port is not currently ~~functional~~ **supported**. 
+On the left side panel, you will find several peripheral ports. From the front, you will find an HDMI port and a 3.5mm audio-out jack. The 3.5mm jack is not currently supported. The SD card slot is at the bottom of the left side panel, in the centre. Towards the rear of the left side panel, you will find two standard USB ports and a USB-B port. The USB-B port is not currently supported. 
 
 At the right-hand side of the rear panel, you will find the power on/off button, which is proud of the surface. Immediately to the left of the power on/off button is the power socket. 
 
@@ -62,12 +57,12 @@ Getting started
 
 Place Canute 360 on a flat surface, with the three large control buttons
 on the front panel facing towards you. Insert the power supply into the
-socket towards the right of the rear panel of Canute 360, and **briefly; maybe explicitly say half a second or so** press the
+socket towards the right of the rear panel of Canute 360, and briefly press the
 small on/off button located immediately to the right of the power socket
 once to turn the unit on. 
 
 Canute 360 will take around 50 seconds to turn
-on. During this time the top line of the display will raise and lower momentarily several times. You will then hear, feel, and see each of the nine lines of Braille ~~loading~~ **clearing any previous content** one at a time. 
+on. During this time the top line of the display will raise and lower momentarily several times. You will then hear, feel, and see each of the nine lines of Braille clearing any previous content one at a time. 
 
 Navigation controls
 -------------------
