@@ -47,7 +47,7 @@ At the right-hand side of the rear panel, you will find the power on/off button,
 
 There are no controls or sockets on the right-hand side panel of your Canute 360. 
 
-Your Canute 360 does not contain any user serviceable parts. The base panel and side plates should only be removed or opened by a qualified service engineer.
+Your Canute 360 does not contain any user-serviceable parts. The base panel and side plates should only be opened or removed by a qualified service engineer.
 
 Getting started
 ---------------
@@ -57,8 +57,7 @@ on the front panel facing towards you. Insert the power supply into the
 socket towards the right of the rear panel of Canute, and press the
 small on/off button located immediately to the right of the power socket
 once to turn the unit on. Canute 360 will take around 50 seconds to turn
-on. During this time you will hear, feel, and see each of the nine lines
-of Braille initialising one at a time. 
+on. During this time the top line of the display will raise and lower momentarily several times. You will then hear, feel, and see each of the nine lines of Braille loading one at a time. 
 
 Navigation controls
 -------------------
@@ -72,7 +71,7 @@ button. These are labelled with numbers one through to nine in Braille;
 corresponding to the adjacent line on the display.
 
 Immediately above the first triangular line select button is a circular
-"help" button. This is labelled "H" (`⠓`) in Braille.
+"help" button. This is labelled "H" (`⠓`) in Braille. You can press this button at any time to bring up a help file for the page you are currently viewing. 
 
 Immediately below the last triangular line select button is a square
 button, labelled "0" (`⠚`) in Braille.
@@ -290,11 +289,11 @@ disappear. It is now safe to remove the power supply from Canute 360.
 Caring for your Canute 360
 --------------------------
 
-Your Canute 360 does not contain any user serviceable parts. The base panel and side plates should only be removed or opened by a qualified service engineer. 
+Your Canute 360 does not contain any user serviceable parts. The base panel and side plates should only be opened or removed by a qualified service engineer. 
 
-You can clean the front and sides of your Canute using a damp, but not wet, lint-free cloth. Bristol Braille Technology recommends cleaning your Canute at least once a month. 
+You can clean the front and sides of your Canute 360 using a damp, but not wet, lint-free cloth. Bristol Braille Technology recommends cleaning your Canute 360 at least once a month. 
 
-If you store your Canute inside the shipping box, you may notice a powdery white residue building up on the front and side panels. This is normal, does not affect operation, and can be removed by wiping with a damp (but not wet) lint-free cloth. 
+If you store your Canute 360 inside the shipping box, you may notice a powdery white residue building up on the front and side panels. This is normal, does not affect operation, and can be removed by wiping with a damp (but not wet) lint-free cloth. 
 
 Updating your Canute software
 -----------------------------
