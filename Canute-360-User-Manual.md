@@ -7,7 +7,7 @@ Canute 360 features a nine-line display, with each line comprised of 40 cells of
 
 With Canute 360, you can read files in Braille, as well as insert, edit, and navigate to bookmarks.
 
-You can also plug in a standard computer monitor using the HDMI port to view the text displaying on Canute 360 in both SimBraille and Braille. 
+You can also plug in a standard computer monitor using the HDMI port to view the text displaying on Canute 360 in both print and Braille. 
 
 Bristol Braille Technology is a not for profit community interest company. Your purchase will allow us to continue to invest in and develop new Braille products to benefit the wider blind community.
 
@@ -145,18 +145,13 @@ or performance of any third party Braille translation service.
 Transferring Braille files to Canute 360
 ----------------------------------------
 
-To get a file onto Canute 360, you will need an SD card. Copy and paste the file onto the SD card. Insert the SD card back into the SD card slot towards the centre of the bottom of the left side panel. Turn Canute 360 on, navigate to the library menu, and the file will appear in the library menu.  
-
-Ensure that only \*.BRF; \*.PEF, and \*.TXT files are stored on the SD
-card, or USB stick as other file types are not supported. Do not use
-folders, simply copy and paste files directly onto the SD card. Files
-are arranged in the menu first numerically, and then alphabetically.
+To get a file onto Canute 360, you will need an SD card. Copy and paste the file onto the SD card. Do not use folders, simply copy and paste files directly onto the SD card. Insert the SD card back into the SD card slot towards the centre of the bottom of the left side panel. Turn Canute 360 on, navigate to the library menu, and the file will appear in the library menu. Files are arranged in the menu first numerically, and then alphabetically.
 
 You can also use a standard USB memory stick to get files onto Canute
 360. Copy and paste the file onto the memory stick, and insert it into
-the USB port on the left side panel of Canute 360.  **Talk to Ed; I'm not sure what we're revealing about USB support.**
+the USB port on the left side panel of Canute 360. If you are using a USB stick, ensure that an SD card is inserted into the SD card slot, or bookmarks and current page will not be saved. 
 
-You may notice a file called canute.book_name.brf.txt" (where "book_name" is the filename of your book) on the SD card or USB stick. This file is used for storing bookmarks and page information. You should not delete this file, or you will delete any bookmarks stored within it. 
+You may notice two files called "canute.book_name.brf.txt" (where "book_name" is the filename of your book) and "canute_state.txt" on the SD card or USB stick. These files are used for storing bookmarks and page information. You should not delete this files, or you will delete any bookmarks stored within them. 
 
 Choosing a book from the library
 --------------------------------
@@ -196,7 +191,9 @@ move back one page in the library menu.
 Once a file is selected, it will load one line at a time, taking around
 10 seconds to load the whole page.
 
-To return from the library menu to the book you were reading, press either the large menu button or line select button one. 
+To return from the library menu to the book you were reading, press either the large menu button or line select button one.
+
+There are two files built into the library menu which will always appear. One is for service engineers to use while cleaning and testing, and the other contains information about Bristol Braille Technology.
 
 Moving within a file
 --------------------
@@ -218,6 +215,8 @@ Main menu
 From the main menu, you can insert a bookmark at the current page,
 return to a bookmark that was previously placed within a file, or
 navigate to a given page within a book.
+
+To navigate to the main menu, press the large menu button. While any menu on Canute 360, pressing the menu button again will return you to the last page you were reading. 
 
 As with all menus on Canute 360, to select an item from the main menu, press
 the triangular line select button immediately to the left of the menu
@@ -280,7 +279,8 @@ selection.
 Monitor output
 --------------
 
-You can view text displayed by Canute ~~in both simbraille and in Braille-ASCII~~ **same again here** using a standard computer monitor. Simply plug your monitor into the HDMI port towards the front of the left side panel. The Braille will display in print in a green font, and the Braille will display below in a white font. 
+You can view text displayed by Canute in both print and Braille using a standard computer monitor. Simply plug your monitor into the HDMI port towards the front of the left side panel. The print representation will display in a green font, and the Braille will display below in a white font. 
+
 
 Shutdown
 --------
@@ -299,7 +299,7 @@ Caring for your Canute 360
 
 Your Canute 360 does not contain any user serviceable parts. The base panel and side plates should only be opened or removed by a qualified service engineer. 
 
-You can clean the front and sides of your Canute 360 using a damp, but not wet, lint-free cloth. Bristol Braille Technology recommends cleaning your Canute 360 at least once a month. You should only attempt to clean your Canute 360 when it is turned off, with the power disconnected. 
+You can clean the front and sides of your Canute 360 using a damp, but not wet, lint-free cloth. Bristol Braille Technology recommends cleaning your Canute 360 at least once a month. You should only attempt to clean your Canute 360 when it is turned off, with the power disconnected. Do not attempt to clean any mechanical parts of the Braille display yourself. 
 
 If you store your Canute 360 inside the shipping box, you may notice a powdery white residue building up on the front and side panels. This is normal, does not affect operation, and can be removed by wiping with a damp (but not wet) lint-free cloth. 
 
