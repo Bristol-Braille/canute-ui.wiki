@@ -143,9 +143,7 @@ or performance of any third party Braille translation service.
 Transferring Braille files to Canute 360
 ----------------------------------------
 
-To get a file onto Canute 360, you will need an SD card. Copy and paste the file onto the SD card. Insert the SD card back into the SD card ~~reader~~ **I would say 'slot' here to be consistent with description of ports earlier and with the expectation that it's just a space, not a dedicated device folks have to use.** towards the
-centre of the bottom of the left side panel. Turn Canute 360 on, and the
-file will appear in the library menu.  **Arguably a bit confusing because people might expect new books alter the start-up behaviour, which is always to display a book page.**
+To get a file onto Canute 360, you will need an SD card. Copy and paste the file onto the SD card. Insert the SD card back into the SD card slot towards the centre of the bottom of the left side panel. Turn Canute 360 on, navigate to the library menu, and the file will appear in the library menu.  
 
 Ensure that only \*.BRF; \*.PEF, and \*.TXT files are stored on the SD
 card, or USB stick as other file types are not supported. Do not use
@@ -156,7 +154,7 @@ You can also use a standard USB memory stick to get files onto Canute
 360. Copy and paste the file onto the memory stick, and insert it into
 the USB port on the left side panel of Canute 360.  **Talk to Ed; I'm not sure what we're revealing about USB support.**
 
-You may notice a file called ~~"book_name.brf.txt"~~ **always has the 'canute' prefix** on the SD card or USB stick. This file is used for storing bookmarks and page information. You should not delete this file, or you will delete any bookmarks stored within it. 
+You may notice a file called canute.book_name.brf.txt" (where "book_name" is the filename of your book) on the SD card or USB stick. This file is used for storing bookmarks and page information. You should not delete this file, or you will delete any bookmarks stored within it. 
 
 Choosing a book from the library
 --------------------------------
@@ -179,7 +177,7 @@ left of the menu option to select it. The library menu will load, one
 line of Braille at a time, from top to bottom. The entire page will take
 around 10 seconds to display.
 
-The library menu will display a list of all the **recognised braille** files on the SD card or
+The library menu will display a list of all the recognised braille files on the SD card or
 USB stick.
 
 To select a file, press the line select button to the left of the file
@@ -196,7 +194,7 @@ move back one page in the library menu.
 Once a file is selected, it will load one line at a time, taking around
 10 seconds to load the whole page.
 
-To return ~~to the last book you were reading from the library menu~~ **from the library menu to the book you were reading --- otherwise it suggests you can switch between books**, press either the large menu button or line select button one. 
+To return from the library menu to the book you were reading, press either the large menu button or line select button one. 
 
 Moving within a file
 --------------------
@@ -210,7 +208,7 @@ to move forward one page within a file.
 Press the large back button to the left of centre to move back one page
 within a file, similar to turning the pages in a physical book.
 
-In the unlikely event you notice any errors in the Braille, or dots out of place, you can refresh the Braille display by pressing and holding the square "0" (`⠚`) button for a couple of seconds.  **Reset takes ~20s, and there may well be a delay of a few seconds afterwards**
+In the unlikely event you notice any errors in the Braille, or dots out of place, you can refresh the Braille display by pressing and holding the square "0" (`⠚`) button for a couple of seconds. The display will reset after around 20 seconds. 
 
 Main menu
 ---------
@@ -231,10 +229,8 @@ left of the reading surface.
 
 To go to page 20, for example, press button number two, followed by the
 zero button. You will hear, feel, and see one line of Braille click up
-and down to confirm the selection. Press the forward button to navigate
-to the selected page, or the back button to return to ~~the last page that
-was read.~~ **See bug #247; Tim expected this meant he could jump around even after invoking Go**
-
+and down to confirm the selection, then press the forward button to navigate
+to the selected page. Alternatively, press the back button to undo your selection. 
 
 
 Bookmarks
@@ -247,7 +243,7 @@ menu button on the front panel of Canute 360.
 To insert a bookmark, press the line select button immediately to the
 left of "INSERT BOOKMARK AT CURRENT PAGE" (`⠊⠝⠎⠑⠗⠞  ⠃⠕⠕⠅⠍⠁⠗⠅  ⠁⠞  ⠉⠥⠗⠗⠑⠝⠞  ⠏⠁⠛⠑`)
 
-A bookmark will be inserted at the current page.  **Currently no feedback is given!  Don't know how to handle that.**
+A bookmark will be inserted at the current page. NB there is currently no feedback when a bookmark is inserted, this will be fixed in a later software release. 
 
 To retrieve a bookmark, press the line select button immediately to the
 left of "CHOOSE FROM EXISTING BOOKMARKS" (`⠉⠓⠕⠕⠎⠑  ⠋⠗⠕⠍  ⠑⠭⠊⠎⠞⠊⠝⠛  ⠃⠕⠕⠅⠍⠁⠗⠅⠎`).
@@ -282,7 +278,7 @@ selection.
 Monitor output
 --------------
 
-You can view text displayed by Canute ~~in both simbraille and in Braille-ASCII~~ **same again here** using a standard computer monitor. Simply plug your monitor into the HDMI port towards the front of the left side panel. The Braille-ASCII will display in a green font, and the ~~simbraille~~ **same again** will display below in a white font. 
+You can view text displayed by Canute ~~in both simbraille and in Braille-ASCII~~ **same again here** using a standard computer monitor. Simply plug your monitor into the HDMI port towards the front of the left side panel. The Braille will display in print in a green font, and the Braille will display below in a white font. 
 
 Shutdown
 --------
@@ -291,17 +287,17 @@ To safely turn off your Canute 360, press the power button located to
 the right of the power socket on the back panel. You will hear, see and
 feel each line of the display reset, and drop down into the display.
 After a few seconds the top line of the display will refresh to show
-"PLEASE WAIT..." (`⠠⠏⠇⠑⠁⠎⠑  ⠺⠁⠊⠞⠲⠲⠲`). After around ten seconds, this will
-disappear. It is now safe to remove the power supply from Canute 360.
+"PLEASE WAIT..." (`⠠⠏⠇⠑⠁⠎⠑  ⠺⠁⠊⠞⠲⠲⠲`), and the other 8 lines will lower. After around ten seconds, the first line will
+also lower. It is now safe to remove the power supply from Canute 360.
 
-**"Please wait..." appears first and all the other lines just lower**
+
 
 Caring for your Canute 360
 --------------------------
 
 Your Canute 360 does not contain any user serviceable parts. The base panel and side plates should only be opened or removed by a qualified service engineer. 
 
-You can clean the front and sides of your Canute 360 using a damp, but not wet, lint-free cloth. Bristol Braille Technology recommends cleaning your Canute 360 at least once a month.  **I would make sure to say it needs to be off when you do it; at best you're likely to accidentally hit buttons!**
+You can clean the front and sides of your Canute 360 using a damp, but not wet, lint-free cloth. Bristol Braille Technology recommends cleaning your Canute 360 at least once a month. You should only attempt to clean your Canute 360 when it is turned off, with the power disconnected. 
 
 If you store your Canute 360 inside the shipping box, you may notice a powdery white residue building up on the front and side panels. This is normal, does not affect operation, and can be removed by wiping with a damp (but not wet) lint-free cloth. 
 
@@ -313,7 +309,7 @@ software updates for Canute 360 to fix any issues; improve performance,
 or add additional features.
 
 Each update will come with installation instructions. To install an
-update, you will require a ~~clean~~ **As in disinfected?  Empty!** USB stick or FAT32 format SD card. Most smaller capacity SD cards will be FAT32 format. For full installation instructions, consult the readme document packaged with your software
+update, you will require an empty USB stick or FAT32 format SD card. Most smaller capacity SD cards will be FAT32 format. For full installation instructions, consult the readme document packaged with your software
 update.
 
 Support
