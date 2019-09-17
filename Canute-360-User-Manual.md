@@ -56,7 +56,9 @@ Place Canute 360 on a flat surface, with the three large control buttons
 on the front panel facing towards you. Insert the power supply into the
 socket towards the right of the rear panel of Canute, and press the
 small on/off button located immediately to the right of the power socket
-once to turn the unit on. Canute 360 will take around 50 seconds to turn
+once to turn the unit on. 
+
+Canute 360 will take around 50 seconds to turn
 on. During this time the top line of the display will raise and lower momentarily several times. You will then hear, feel, and see each of the nine lines of Braille loading one at a time. 
 
 Navigation controls
@@ -204,6 +206,8 @@ to move forward one page within a file.
 
 Press the large back button to the left of centre to move back one page
 within a file, similar to turning the pages in a physical book.
+
+In the unlikely event you notice any errors in the Braille, or dots out of place, you can refresh the Braille display by pressing and holding the square "0" (`⠚`) button for a couple of seconds. 
 
 Main menu
 ---------
