@@ -36,15 +36,15 @@
 ## Input and ports
 
  - A total of buttons along the left-hand side;
- - Besides the nine Braille these are marked between 1--9, acting as selection buttons which correspond with menu items on each line.
+ - Besides the nine lines of Braille these buttons are marked between 1--9, acting as selection buttons which correspond with menu items on each line.
  - Below the ninth line is a button marked '0'. In combination with the buttons above this allows for page selection by page number.
-        * Above the first line is a button marked 'h' for contextual help.
+ -  Above the first line is a button marked 'h' for contextual help.
  - Three large buttons --- Previous, Menu and Next --- below the ninth line.
  - On the left-hand side of the unit:
- 	* Two USB-A ports for loading books via a USB memory stick.
- 	* One USB-B port for connecting to an external computer to act as a display (this functionality it still in development and will be released as an upgrade for all early purchasers of Canute 360).
- 	* One SD card slot for storing the library of files and user settings.
-        * One 3.5mm audio-out jack (this is made available to allow for potential future upgrades).
+ - Two USB-A ports for loading books via a USB memory stick.
+ - One USB-B port for connecting to an external computer to act as a display (this functionality it still in development and will be released as an upgrade for all early purchasers of Canute 360).
+ - One SD card slot for storing the library of files and user settings.
+ - One 3.5mm audio-out jack (this is made available to allow for potential future upgrades).
  - The power-in port, accepting standard laptop power supplies at 19V, on the right-hand side of the back of the unit. Base unit will be mains only in its initial iteration.
 
 ## Physical description
