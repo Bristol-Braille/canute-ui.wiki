@@ -35,7 +35,7 @@
 
 ## Input and ports
 
- - Elevent buttons along the left-hand side;
+ - Eleven buttons along the left-hand side;
         * Besides the nine Braille these are marked between 1--9, acting as selection buttons which correspond with menu items on each line.
         * Below the ninth line is a button marked '0'. In combination with the buttons above this allows for page selection by page number.
         * Above the first line is a button marked 'h' for contextual help.
