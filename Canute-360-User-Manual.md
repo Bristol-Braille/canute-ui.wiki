@@ -31,6 +31,8 @@ Within this user manual, where text displayed in Braille by Canute 360 is refere
 
 Please note that most Braille examples in this manual are represented in grade one English Braille. These will change depending on the language and code selection in the system menu. 
 
+**Before using this information and the product it supports, be sure to read and understand the important safety information at the end of this doccument**
+
 
 
 Physical description
@@ -313,6 +315,42 @@ or add additional features.
 Each update will come with installation instructions. To install an
 update, you will require an empty USB stick or FAT32 format SD card. Most smaller capacity SD cards will be FAT32 format. For full installation instructions, consult the readme document packaged with your software
 update.
+
+Important Safety Information
+----------------------------
+
+**CAUTION: before using this manual please read and understand all the related safety information for this product.**
+
+**Service and Support**
+
+Your Canute 360 does not contain any user serviceable parts. The base panel and side plates should only be opened or removed by a qualified service engineer. Do not attempt to service your Canute 360 yourself unless instructed to do so by the customer support centre. Only use a service provider who is approved by Bristol Braille Technology.
+
+**Power cords and power adapters**
+
+Use only the power cords and power adapters supplied by Bristol Braille Technology. 
+Never wrap a power cord around a power adapter or other object. Doing so can stress the cord in ways that can cause the cord to fray, crack, or crimp. This can present a safety hazard. 
+Always route power cords so that they will not be walked on, tripped over, or pinched by objects. 
+Protect power cord and power adapters from liquids. Do not use any power adapter that shows corrosion at the ac input pins or shows signs of overheating (such as deformed plastic) at the ac input or anywhere on the power adapter. 
+
+**Heat and product ventilation**
+
+You Canute 360 and it's power adapter can generate heat while in use. This is perfectly normal. Your Canute 360 is a desktop device and should always be placed on a desk or table. You should never place your Canute 360 on a bed, sofa, carpet or other flexible surface. To avoid the risk of injury, you should never leave your Canute 360 in contact with your lap or any other body parts during operation. You should always turn off your Canute 360 and disconnect the power adapter when not in use.
+
+**Operating environment**
+
+Your Canute 360 is designed to work best at temperatures between 10°C and 25°C (50°F-80°F) with humidity ranging between 35% and 80%. If your Canute 360 is stored or transported in temperatures less than 10°C (50°F), you should allow the temperature of your Canute 360 to rise slowly to between 10°C and 25°C (50°F-80°F) before use. This process could take up to two hours.
+
+Failure to allow your device to rise to an optimal operating temperature before use could result in irreparable damage to your Canute 360. 
+
+Do not place any beverages on top of or beside your Canute 360. If liquid is spilled on the Canute, a short circuit or other damage might occur. Do not eat or smoke over your Canute. Any particles that fall into your Canute 360 may damage the internal mechanism. 
+
+**Electrical input**
+
+Your Canute 360 is designed to work under the following electrical conditions:
+
+Input voltage: minimum 100V(ac) maximum 240V(ac), input frequency between 50Hz and 60Hz
+
+
 
 Support
 -------
