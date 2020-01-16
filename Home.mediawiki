@@ -19,7 +19,7 @@ View the [http://www.bristolbraille.co.uk/warranty Canute 360 Warranty]
 
 [http://www.atguys.com/canutetools/wordfind.htm Canute Word Search Maker from AT Guys]
 
-[[Braille Ready Files released with Canute 360]]
+[[Braille Ready Files to use with Canute 360]]
 
 
 == Editing a Wiki ==
