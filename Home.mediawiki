@@ -19,15 +19,9 @@ View the [http://www.bristolbraille.co.uk/warranty Canute 360 Warranty]
 
 [http://www.atguys.com/canutetools/wordfind.htm Canute Word Search Maker from AT Guys]
 
+[[Braille Ready Files released with Canute 360]]
 
 
-
-== Getting Started Editing a Wiki ==
+== Editing a Wiki ==
 
 Consult the [//meta.wikimedia.org/wiki/Help:Contents User's Guide] for information on using the wiki software.
-
-* [//www.mediawiki.org/wiki/Special:MyLanguage/Manual:Configuration_settings Configuration settings list]
-* [//www.mediawiki.org/wiki/Special:MyLanguage/Manual:FAQ MediaWiki FAQ]
-* [https://lists.wikimedia.org/mailman/listinfo/mediawiki-announce MediaWiki release mailing list]
-* [//www.mediawiki.org/wiki/Special:MyLanguage/Localisation#Translation_resources Localise MediaWiki for your language]
-
