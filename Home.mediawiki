@@ -11,7 +11,7 @@ View the [[Canute 360 Frequently Asked Questions]]
 
 View the [[Canute 360 Technical Specification]]
 
-View the [http://www.bristolbraille.co.uk/warranty warranty]
+View the [http://www.bristolbraille.co.uk/warranty Canute 360 Warranty]
 
 [[Upgrade your Canute 360 to the latest software]]
 
