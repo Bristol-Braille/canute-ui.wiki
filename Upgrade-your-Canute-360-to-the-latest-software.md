@@ -1,27 +1,37 @@
-20190911 Canute 360 upgrade
+20200114 Canute 360 upgrade to v1.3.16
 =======================================
 
 
-Notes: READ BEFORE USING UPGRADE!
+Notes: READ BEFORE UPGRADING!
 ---------------------------------------
 
-DO NOT APPLY THIS TO AN OLD PROTOTYPE CANUTE! Doing so will brick the machine. This is only intended for the production Canute 360. If in any doubt email enquiries@bristolbraille.co.uk or phone +44 (0)117 325 3022.
+DO NOT APPLY THIS TO AN OLD PROTOTYPE CANUTE! Doing so will brick the machine. This is only intended for the production Canute 360. 
 
-This upgrade improves book loading on the Canute 360. After upgrading you will notice that the Canute will smoothly load books, even if there are hundreds of books each thousands of pages long.
-
-There are also bug fixes for incorrect page counts and the bookmark menu help text has been restored.
+DO NOT APPLY THIS TO A CANUTE UNLESS IT IS ALREADY RUNNING AT LEAST VERSION 1.3.14! You Can find the current version by going into the 'system menu'.
 
 Please apply this upgrade to one machine first (to test whether it works) before rolling it out to others.
+
+If in any doubt email enquiries@bristolbraille.co.uk or phone +44 (0)117 325 3022.
+
+
+Description of changes
+---------------------------------------
+
+This upgrade improves the mechanical performance of the display, reducing errors in Braille output.
+
+You will notice the 'hard reset' performed on start-up sounds different. You will also notice the Canute now runs with a slightly different ticking background noise when idling between changing pages.
+
+After you have applied this upgrade your Canute will be on version 1.3.16.
 
 
 Links
 ---------------------------------------
 
-http://bristolbraille.co.uk/upgrades/20190911_canute_360_upgrade/README.txt
+[http://bristolbraille.co.uk/upgrades/20200114_canute_360_upgrade/README.txt]
 
-http://bristolbraille.co.uk/upgrades/20190911_canute_360_upgrade/system-v1.3.14.squashfs
+[http://bristolbraille.co.uk/upgrades/20200114_canute_360_upgrade/system-v1.3.16.squashfs]
 
-http://bristolbraille.co.uk/upgrades/20190911_canute_360_upgrade/sysupgrade
+[http://bristolbraille.co.uk/upgrades/20200114_canute_360_upgrade/sysupgrade]
 
 
 Instructions
@@ -29,7 +39,7 @@ Instructions
 
 Download the files above to your local PC.
 
-The three files are titled 'README.txt', 'sysupgrade' and 'system-v1.3.14.squashfs' (total of ~345MiB).
+The three files are titled 'README.txt', 'sysupgrade' and 'system-v1.3.16.squashfs' (total of ~345MiB).
 
 Copy the latter two onto a FAT32 formated USB stick or SD card. If in doubt use a small-volume USB stick as these are most likely to be formatted as FAT32.
 
