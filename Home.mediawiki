@@ -11,7 +11,7 @@ View the [[Canute 360 Frequently Asked Questions]]
 
 View the [[Canute 360 Technical Specification]]
 
-View the [http://www.bristolbraille.co.uk/2020-01-16_warranty_bristol_braille_cic_policy.doc warranty]
+View the [http://www.bristolbraille.co.uk/warranty warranty]
 
 [[Upgrade your Canute 360 to the latest software]]
 
