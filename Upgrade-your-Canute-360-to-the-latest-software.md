@@ -27,11 +27,11 @@ After you have applied this upgrade your Canute will be on version 1.3.16.
 Links
 ---------------------------------------
 
-[http://bristolbraille.co.uk/upgrades/20200114_canute_360_upgrade/README.txt]
+http://bristolbraille.co.uk/upgrades/20200114_canute_360_upgrade/README.txt
 
-[http://bristolbraille.co.uk/upgrades/20200114_canute_360_upgrade/system-v1.3.16.squashfs]
+http://bristolbraille.co.uk/upgrades/20200114_canute_360_upgrade/system-v1.3.16.squashfs
 
-[http://bristolbraille.co.uk/upgrades/20200114_canute_360_upgrade/sysupgrade]
+http://bristolbraille.co.uk/upgrades/20200114_canute_360_upgrade/sysupgrade
 
 
 Instructions
