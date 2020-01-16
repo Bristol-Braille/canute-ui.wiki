@@ -5,9 +5,9 @@
 Notes: READ BEFORE UPGRADING!
 ---------------------------------------
 
-DO NOT APPLY THIS TO AN OLD PROTOTYPE CANUTE! Doing so will brick the machine. This is only intended for the production Canute 360. 
+DO NOT APPLY THIS TO A PROTOTYPE CANUTE. This is only intended for the production Canute 360. 
 
-DO NOT APPLY THIS TO A CANUTE UNLESS IT IS ALREADY RUNNING AT LEAST VERSION 1.3.14! You Can find the current version by going into the 'system menu'.
+DO NOT APPLY THIS TO A CANUTE UNLESS IT IS ALREADY RUNNING AT LEAST VERSION 1.3.14. You Can find the current version by going into the 'system menu'.
 
 Please apply this upgrade to one machine first (to test whether it works) before rolling it out to others.
 
