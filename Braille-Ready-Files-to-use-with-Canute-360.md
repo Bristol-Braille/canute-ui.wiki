@@ -3,9 +3,7 @@ Books loaded onto Canute 360 on release
 
 http://bristolbraille/canute_books/2020-01-20_release_books.zip
 
-Contains
---------
-
+Contains:
 
 * Canute_360_manual.brf
 * War and Peace.brf
