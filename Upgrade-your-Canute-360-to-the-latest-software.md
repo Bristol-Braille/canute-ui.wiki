@@ -46,11 +46,11 @@ Download the zip file above to your local PC.
 
 Extract the all three files from the zip, titled 'README.txt', 'sysupgrade' and 'system-v1.3.16.squashfs' (total of ~345MiB).
 
-Copy all these files onto a FAT32 formatted USB stick or SD card. If in doubt use a small-volume USB stick as these are most likely to be formatted as FAT32.
+Copy all these files onto an empty FAT32 formatted USB stick or SD card ("the medium"). If in doubt use a small-volume USB stick as these are most likely to be formatted as FAT32.
 
 Ensure your Canute 360 is turned off. 
 
-Put the media in. If using an SD card be sure to put it in the correct way, which is with the connectors facing up and towards the Canute. 
+Put the medium in the Canute. If using an SD card be sure to put it in the correct way, which is with the connectors facing up and towards the Canute. 
 
 Turn it on using the switch at the back. The Canute will now go through the upgrade procedure. 
 
@@ -58,4 +58,6 @@ It should take between five and fifteen minutes, but if it takes longer let it r
 
 The Canute will display messages informing you of upgrade progress. If you do not get an initial message on the top line of the display within a few minutes the upgrade is not running.
 
-Once it is done please make a local copy of the log file left on the SD card or USB stick you used for the upgrade.
+Once it is done please make a local copy of the log file left on the medium you used for the upgrade. 
+
+Now delete the original three files ('README.txt', 'sysupgrade' and 'system-v1.3.16.squashfs') from the medium. 
