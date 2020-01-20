@@ -35,8 +35,7 @@ List of files to extract from the zip:
 * 'system-v1.3.16.squashfs'
 * 'sysupgrade'
 
-If you are unsure how to extract files from a zip please see these instructions:
-* https://www.wikihow.tech/Extract-Zip-Files
+If you are unsure how to extract files from a zip please see these instructions: https://www.wikihow.tech/Extract-Zip-Files
 
 
 Instructions
