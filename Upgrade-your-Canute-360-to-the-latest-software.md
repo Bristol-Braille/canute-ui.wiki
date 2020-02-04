@@ -2,7 +2,7 @@
 =======================================
 
 
-Notes: READ BEFORE UPGRADING!
+Notes: READ BEFORE UPGRADING
 ---------------------------------------
 
 DO NOT APPLY THIS TO A PROTOTYPE CANUTE. This is only intended for the production Canute 360. 
