@@ -7,8 +7,6 @@ Canute 360 features a nine-line display, with each line comprised of 40 cells of
 
 With Canute 360, you can read files in Braille, as well as insert, edit, and navigate to bookmarks.
 
-You can also plug in a standard computer monitor using the HDMI port to view the text displaying on Canute 360 in both print and Braille. 
-
 Bristol Braille Technology is a not for profit community interest company. Your purchase will allow us to continue to invest in and develop new Braille products to benefit the wider blind community.
 
 Inside the box
@@ -46,7 +44,7 @@ At the top left-hand corner of the top surface, you will find a circular button,
 
 In the centre of the top surface, beneath the final line of the Braille display you will find "BACK" (`⠃⠁⠉⠅`); "MENU" (`⠍⠢⠥`) and "FORWARD" (`⠿⠺⠜⠙`) labels. On the front surface of Canute 360, you will find the back, menu and forward navigation buttons. 
 
-On the left side panel, you will find several peripheral ports. From the front, you will find an HDMI port and a 3.5mm audio-out jack. The 3.5mm jack is not currently supported. The SD card slot is at the bottom of the left side panel, in the centre. Towards the rear of the left side panel, you will find two standard USB ports and a USB-B port. The USB-B port is not currently supported. 
+On the left side panel, you will find several peripheral ports. From the front, you will find an HDMI port and a 3.5mm audio-out jack, which are not currently supported. The SD card slot is at the bottom of the left side panel, in the centre. Towards the rear of the left side panel, you will find two standard USB ports and a USB-B port. The USB-B port is not currently supported. 
 
 At the right-hand side of the rear panel, you will find the power on/off button, which is proud of the surface. Immediately to the left of the power on/off button is the power socket. 
 
@@ -277,12 +275,6 @@ selection menu. You can then select a language or Braille code using the
 triangular line select button immediately to the left of your chosen
 language or code. Press the forward button once to confirm your
 selection.
-
-Monitor output
---------------
-
-You can view text displayed by Canute in both print and Braille using a standard computer monitor. Simply plug your monitor into the HDMI port towards the front of the left side panel. The print representation will display in a green font, and the Braille will display below in a white font. 
-
 
 Shutdown
 --------
