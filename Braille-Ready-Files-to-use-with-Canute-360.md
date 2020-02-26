@@ -1,13 +1,12 @@
 Books loaded onto Canute 360 on release
 ========================================
 
-http://bristolbraille.co.uk/shared/canute_books/2020-02-11_release_books.zip
+http://bristolbraille.co.uk/shared/canute_books/2020-02-26_release_books.zip
 
 Contains:
 
 * Canute_360_manual.brf
 * English Premier League table.brf
-* Frankenstein.brf
 * Mozart Sn14 III Canute.brf
 * Pascals Triangle.brf
 * Calendar 2020.brf
