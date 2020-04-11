@@ -1,6 +1,6 @@
 = Canute 360 Customer Support =
 
-[http://bristolbraille.co.uk/ Go to the Bristol Braille Technology CIC web site]
+[http://bristolbraille.co.uk/ Return to the Bristol Braille Technology CIC website &swarr;]
 
 [[Upgrade your Canute 360 to the latest software]]
 
