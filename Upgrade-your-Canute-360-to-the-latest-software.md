@@ -11,7 +11,7 @@ Please only apply this upgrade to a Canute that is already running at version 1.
 
 Please apply this upgrade to one machine first (to test whether it works) before rolling it out to any others.
 
-If in any doubt email enquiries@bristolbraille.co.uk or phone +44 (0)117 325 3022.
+If in any doubt email support@bristolbraille.co.uk or phone +44 (0)117 325 3022.
 
 
 Description of changes
@@ -26,7 +26,6 @@ Download link
 ---------------------------------------
 
 http://bristolbraille.co.uk/upgrades/20200204_canute_360_upgrade.zip
-
 
 List of files to extract from the zip:
 * 'README.txt'
