@@ -4,7 +4,7 @@ Canute 360 is available to consumers for £1,895 from techno-vision systems (htt
 
 ## I am located outside the UK. Where can I purchase Canute 360?
 
-You can find a full list of confirmed Canute 360 distributors at https://tinyurl.com/canute-distributors. If you are an experienced distributor of Braille products and wish to become a distributor, please contact Bristol Braille Technology on enquiries@bristolbraille.co.uk 
+You can find a full list of confirmed Canute 360 distributors at http://bristolbraille.co.uk/order.htm. If you are an experienced distributor of Braille products and wish to become a distributor, please contact Bristol Braille Technology on enquiries@bristolbraille.co.uk 
 
 ## Can Canute 360 open .DOC/.PDF/.EPUB/.TXT/.HTM files?
 
