@@ -336,11 +336,23 @@ Failure to allow your device to rise to an optimal operating temperature before 
 
 Do not place any beverages on top of or beside your Canute 360. If liquid is spilled on the Canute, a short circuit or other damage might occur. Do not eat or smoke over your Canute. Any particles that fall into your Canute 360 may damage the internal mechanism. 
 
+**Overheating**
+
+The Canute has internal thermal management. If it goes above a certain temperature, judged sub-optimal for the mechanism (approximately the same as when the display is hot to the touch), it will pause all operation until the temperature falls. Simply allow it to cool down and it will restart, where it left off, of its own accord.
+
 **Electrical input**
 
 Your Canute 360 is designed to work under the following electrical conditions:
 
 Input voltage: minimum 100V(ac) maximum 240V(ac), input frequency between 50Hz and 60Hz
+
+**Noises during start-up and operation**
+
+When first turned on Canute 360 will make a louder than usual noise as it performs a reset of the display. It will go through this twice before starting up, taking about a minute in total.
+
+Once on and being used the Canute 360 will make a gentler 'line setting' noise for every line on the display that is being changed.
+
+When your Canute 360 is left on and is not being used it will make a gentle 'ticking' noise.
 
 
 
