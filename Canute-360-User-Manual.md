@@ -1,3 +1,5 @@
+**N.B. The online version of the manual at http://bristolbraille.co.uk/support/ is updated periodically and may be newer than the print or BRF copy that came with your Canute. These versions will not contradict each other, but there may be more in-depth information or clarifications in the online version.**
+
 Introduction
 ------------
 
@@ -56,6 +58,8 @@ Your Canute 360 does not contain any user-serviceable parts. The base panel and 
 
 Getting started
 ---------------
+
+When your Canute first arrives please leave it to reach normal room temperature for several hours (or overnight if possible) before turning it on for the first time. Skipping this step will not damage your Canute but may result in errors on the display on first use. This is necessary due to frequently very cold conditions during transit.
 
 Place Canute 360 on a flat surface, with the three large control buttons
 on the front panel facing towards you. Insert the power supply into the
