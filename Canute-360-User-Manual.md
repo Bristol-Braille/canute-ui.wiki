@@ -146,16 +146,32 @@ hours.
 Bristol Braille Technology cannot accept responsibility for the accuracy
 or performance of any third party Braille translation service.
 
-Transferring Braille files to Canute 360
-----------------------------------------
+Transferring Braille files to Canute 360 with an SD card
+--------------------------------------------------------
 
-To get a file onto Canute 360, you will need an SD card. Copy and paste the file onto the SD card. Do not use folders, simply copy and paste files directly onto the SD card. Insert the SD card back into the SD card slot towards the centre of the bottom of the left side panel. Turn Canute 360 on, navigate to the library menu, and the file will appear in the library menu. Files are arranged in the menu first numerically, and then alphabetically.
+To get a file onto Canute 360, you will need an SD card. Your Canute should always have an SD card in it as that is your personal library and where Canute saves its current page and system options like language.
 
-You can also use a standard USB memory stick to get files onto Canute
-360. Copy and paste the file onto the memory stick, and insert it into
-the USB port on the left side panel of Canute 360. If you are using a USB stick, ensure that an SD card is inserted into the SD card slot, or bookmarks and current page will not be saved. 
+Copy and paste the file onto the SD card. Do not use folders, simply copy and paste files directly onto the SD card. Support for folders is coming in a future firmware upgrade.
 
-You may notice two files called "canute.book_name.brf.txt" (where "book_name" is the filename of your book) and "canute_state.txt" on the SD card or USB stick. These files are used for storing bookmarks and page information. You should not delete this files, or you will delete any bookmarks stored within them. 
+Insert the SD card back into the SD card slot towards the centre of the bottom of the left side panel. Turn Canute 360 on, navigate to the library menu, and the file will appear in the library menu. Files are arranged in the menu first numerically, and then alphabetically.
+
+Using USB sticks, more than one SD card, and hot-swapping
+---------------------------------------------------------
+
+You can also use a standard USB memory stick to get files onto Canute 360. You will still need an SD card, or bookmarks and current page will not be saved. Memory sticks should only be used for quickly supplementing your library with new files.
+
+To do this copy and paste the file onto the memory stick, and insert it into a USB port on the left side panel of Canute 360. 
+
+You can also hot-swap between various SD cards and memory sticks, which is especially useful if more than one person is using the Canute. 
+
+Make sure the page is not refreshing before you swap. After you swap leave your Canute for about ten seconds; it will do a full reset and return to the last page visited on that SD card. Remember that your system information, bookmarks and current page are not stored on the Canute itself, so will be swapped with the SD card and/or memory stick.
+
+Special files
+-------------
+
+On your SD card you may notice two types of files called "canute.book_name.brf.txt" (where "book_name" is the filename of your book) and "canute_state.txt". The former is also found on memory sticks. 
+
+These files are used for storing system information, bookmarks and page information. You should not delete these files, or you will delete any bookmarks stored within them. However you can edit the "canute.book_name.brf.txt" file in a PC text editor like Notepad++ to add or remove bookmarks manually.
 
 Choosing a book from the library
 --------------------------------
