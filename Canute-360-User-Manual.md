@@ -1,5 +1,7 @@
 **N.B. The online version of the manual at http://bristolbraille.co.uk/support/ is updated periodically and may be newer than the print or BRF copy that came with your Canute. These versions will not contradict each other, but there may be more in-depth information or clarifications in the online version.**
 
+**Revision no.: 2020-09-13**
+
 Introduction
 ------------
 
