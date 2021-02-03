@@ -1,6 +1,7 @@
-20200114 Canute 360 upgrade to v1.3.19
+20200204 Canute 360 upgrade to v1.3.19
 =======================================
 
+**Note: Next consumer release will be v1.4.XX**
 
 Notes: READ BEFORE UPGRADING!
 ---------------------------------------
