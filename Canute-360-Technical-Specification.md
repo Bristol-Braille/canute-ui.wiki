@@ -4,7 +4,7 @@
 
 * 360 cells: nine lines of forty characters of Braille
 
-* Supports all six-dot Braille codes (including music, maths and all languages) and tactile graphics
+* Supports all six-dot Braille codes (including music, maths and all languages)
 
 * Dimensions: 37cm x 19cm x 4cm (14.5" x 7.5" x 1.5"), 2.8KG (6lb)
 
