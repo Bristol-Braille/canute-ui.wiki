@@ -1,6 +1,6 @@
 ## How much does Canute 360 cost? 
 
-Canute 360 is available to consumers for £1,895 from techno-vision systems (https://www.techno-vision.co.uk). If you are interested in distributing Canute 360, please contact Bristol Braille Technology directly on enquiries@bristolbraille.co.uk to discuss your needs. 
+Canute 360 is available to consumers for £1,895 from Techno-Vision Systems (https://www.techno-vision.co.uk). If you are interested in distributing Canute 360, please contact Bristol Braille Technology directly on enquiries@bristolbraille.co.uk to discuss your needs. 
 
 ## I am located outside the UK. Where can I purchase Canute 360?
 
