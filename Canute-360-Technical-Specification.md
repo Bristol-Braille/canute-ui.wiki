@@ -8,7 +8,7 @@
 
 * Dimensions: 37cm x 19cm x 4cm (14.5" x 7.5" x 1.5"), 2.8KG (6lb)
 
-* 2x USB A; 1x USB A; SD Card slot; 3.5mm audio out
+* 2x USB-A; 1x USB-B; SD Card slot; HDMI out; 3.5mm audio out
 
 * 3 page navigation buttons
 
