@@ -7,11 +7,11 @@ Please email any questions not answered below to support@bristolbraille.co.uk (f
 
 == Using your Canute 360 ==
 
- - Start by familiarising yourself with the [[Canute 360 User Manual]]
+* Start by familiarising yourself with the [[Canute 360 User Manual]]
 
- - Download [[Braille Ready Files to use with Canute 360]] onto an SD card
+* Download [[Braille Ready Files to use with Canute 360]] onto an SD card
 
- - [[Upgrade your Canute 360 to the latest software]]
+* [[Upgrade your Canute 360 to the latest software]]
 
  - View the [[Canute 360 Frequently Asked Questions]]
 
