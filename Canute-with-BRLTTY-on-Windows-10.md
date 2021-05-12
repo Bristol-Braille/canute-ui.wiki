@@ -1,12 +1,7 @@
 
 **N.B.** Reasonably high level of technical competence recommended for attempting the following, including familiarity with the Windows Command Prompt and Devices Manager.
 
-
-## Technical notes
-
 Find BRLTTY here: [https://brltty.app/index.html](https://brltty.app/index.html)
-
-Find the Canute driver details here: [https://github.com/brltty/brltty/tree/master/Drivers/Braille/Canute](https://github.com/brltty/brltty/tree/master/Drivers/Braille/Canute)
 
 
 ## Instructions for setting up
@@ -25,6 +20,8 @@ Find the Canute driver details here: [https://github.com/brltty/brltty/tree/mast
 
 
 ## Instructions for developers using BRLTTY to drive Canute
+
+- [BRLTTY Canute driver](https://github.com/brltty/brltty/tree/master/Drivers/Braille/Canute)
 
 ### Useful commands for controlling BRLTTY+Canute for specific applications: 
 
