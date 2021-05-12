@@ -17,11 +17,23 @@ Find the Canute driver details here: [https://github.com/brltty/brltty/tree/mast
 
  - Install BRLTTY, making sure to use a version no older that v6.1.
 
- - 
+ - Set BRLTTY up to talk to Canute 360, following the instructions from the [BRLTTY Reference Manual](https://brltty.app/doc/Manual-BRLTTY/English/BRLTTY-4.html)
+
+ - `$> brltty -d cn`
 
 (Instruction set TBA. Meanwhile please contact enquiries@bristolbraille.co.uk])
 
+
 ## Instructions for developers using BRLTTY to drive Canute
+
+ - [Useful commands for controlling BRLTTY+Canute for specific applications](https://brltty.app/doc/Manual-BRLTTY/English/BRLTTY-4.html#ss4.1): 
+         * FREEZE (because Canute can only refresh one line per second, roughly 9 seconds per page, so in some circumstances better to avoid rapid window changes being reflected on the Canute until you choose).
+         * WINUP/WINDN (to specify changes by nine lines).
+         * SIXDOTS (Canute is 6-dot).
+ - [Install multiple versions of BRLTTY](https://brltty.app/doc/Manual-BRLTTY/English/BRLTTY-7.html#ss7.1) (as Canute requires v6.1 or higher, whereas a user's system or package manager may come with an older version that cannot be upgraded).
+
+
+### Instructions for developers using BrlAPI to drive Canute
 
 "Brltty has an API known as BrlAPI that works over TCP/IP or over a local socket
 (on Windwos that'd be a naemd pipe). The best way, therefore, would be to run
