@@ -29,12 +29,9 @@ Please email any questions not answered below to support@bristolbraille.co.uk (f
 
 Canute can be used as a display connected to your PC. However most screen-reader software has not yet been updated to work with multiline displays. We are working with screen-reader developers to change this and coming up with some very exciting use-cases. See below for the latest screen-reader support for your Canute.
 
-=== Using Canute with BRLTTY on Windows 10 ===
+Currently all these solutions require a reasonably high level of technical competence to initially set up, such as experience editing the Windows Registry.
 
-Reasonably high level of technical competence recommended for attempting the following, including familiarity with the Windows Command Prompt and Devices Manager.
-
-[Instruction set TBA. Meanwhile please contact enquiries@bristolbraille.co.uk]
-
+ * [Using Canute with BRLTTY on Windows 10]
 
 === Using Canute with Duxbury DBT on Windows 10 ===
 
