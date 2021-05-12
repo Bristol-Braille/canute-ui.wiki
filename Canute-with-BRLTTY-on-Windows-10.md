@@ -26,16 +26,16 @@ Find the Canute driver details here: [https://github.com/brltty/brltty/tree/mast
 
 ## Instructions for developers using BRLTTY to drive Canute
 
- - Useful commands for controlling BRLTTY+Canute for specific applications: 
+### Useful commands for controlling BRLTTY+Canute for specific applications: 
 
-         * [FREEZE](https://brltty.app/doc/Manual-BRLTTY/English/BRLTTY-4.html#ss4.1) (because Canute can only refresh one line per second, roughly 9 seconds per page, so in some circumstances better to avoid rapid window changes being reflected on the Canute until you choose).
+* [FREEZE](https://brltty.app/doc/Manual-BRLTTY/English/BRLTTY-4.html#ss4.1) (because Canute can only refresh one line per second, roughly 9 seconds per page, so in some circumstances better to avoid rapid window changes being reflected on the Canute until you choose).
 
-         * [WINUP/WINDN](https://brltty.app/doc/Manual-BRLTTY/English/BRLTTY-4.html#ss4.1) (to specify changes by nine lines).
+* [WINUP/WINDN](https://brltty.app/doc/Manual-BRLTTY/English/BRLTTY-4.html#ss4.1) (to specify changes by nine lines).
 
-         * [SIXDOTS](https://brltty.app/doc/Manual-BRLTTY/English/BRLTTY-4.html#ss4.1) (Canute is 6-dot).
+* [SIXDOTS](https://brltty.app/doc/Manual-BRLTTY/English/BRLTTY-4.html#ss4.1) (Canute is 6-dot).
  - [Install multiple versions of BRLTTY](https://brltty.app/doc/Manual-BRLTTY/English/BRLTTY-7.html#ss7.1) (as Canute requires v6.1 or higher, whereas a user's system or package manager may come with an older version that cannot be upgraded).
 
-         * [FollowFocus=No](https://brltty.app/doc/Windows.html#sticking-to-a-console) (so a GUI application can update a console window in the background, thus allowing the user to use GUI applications while Canute continues to read from the in-focus console in the background).
+* [FollowFocus=No](https://brltty.app/doc/Windows.html#sticking-to-a-console) (so a GUI application can update a console window in the background, thus allowing the user to use GUI applications while Canute continues to read from the in-focus console in the background).
 
 
 ### Instructions for developers using BrlAPI to drive Canute
@@ -46,5 +46,5 @@ brltty, telling it to use its Canute driver, and to communicate with brltty via
 BrlAPI. NVDA on Windows, and Orca on Linux, are examples of applications that
 use BrlAPI." --- D Mielke
 
- - See the [BrlAPI manual](https://brltty.app/doc/Manual-BrlAPI/English/BrlAPI.html)
+- See the [BrlAPI manual](https://brltty.app/doc/Manual-BrlAPI/English/BrlAPI.html)
 
