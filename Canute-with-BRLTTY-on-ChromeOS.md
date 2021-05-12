@@ -1,5 +1,5 @@
 
-**N.B.** Reasonably high level of technical competence recommended for attempting the following, including familiarity with the Windows Command Prompt and Devices Manager.
+**N.B.** High level of technical competence recommended for attempting the following, including familiarity with the Linux command line.
 
 Find BRLTTY here: [https://brltty.app/index.html](https://brltty.app/index.html)
 
