@@ -18,11 +18,29 @@ Please email any questions not answered below to support@bristolbraille.co.uk (f
 * View the [[Canute 360 Technical Specification]]
 
 
-=== Online tools for using with Canute 360 ===
+== Online tools for using with Canute 360 ==
 
 * [http://www.atguys.com/canutetools/wordfind.htm Canute Word Search Maker from AT Guys]
 
 * [https://robobraille.org/ Use RoboBraille's free online transcription service with its Canute setting]
+
+
+== Using Canute as a display with PCs ==
+
+Canute can be used as a display connected to your PC. However most screen-reader software has not yet been updated to work with multiline displays. We are working with screen-reader developers to change this and coming up with some very exciting use-cases. See below for the latest screen-reader support for your Canute.
+
+=== Using Canute with BRLTTY on Windows 10 ===
+
+Reasonably high level of technical competence recommended for attempting the following, including familiarity with the Windows Command Prompt and Devices Manager.
+
+[Instruction set TBA. Meanwhile please contact enquiries@bristolbraille.co.uk]
+
+
+=== Using Canute with Duxbury DBT on Windows 10 ===
+
+Reasonably high level of technical competence recommended for attempting the following, including familiarity with the Windows Registry.
+
+[Instruction set TBA. Meanwhile please contact enquiries@bristolbraille.co.uk]
 
 
 == Distribution and returns ==
