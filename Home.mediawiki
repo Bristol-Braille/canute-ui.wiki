@@ -31,13 +31,9 @@ Canute can be used as a display connected to your PC. However most screen-reader
 
 Currently all these solutions require a reasonably high level of technical competence to initially set up, such as experience editing the Windows Registry.
 
-* Set up [[Canute with BRLTTY on Windows 10]]
+* Using [[Canute with BRLTTY on Windows 10]]
 
-=== Using Canute with Duxbury DBT on Windows 10 ===
-
-Reasonably high level of technical competence recommended for attempting the following, including familiarity with the Windows Registry.
-
-[Instruction set TBA. Meanwhile please contact enquiries@bristolbraille.co.uk]
+* Using [[Canute with Duxbury DBT on Windows 10]]
 
 
 == Distribution and returns ==
