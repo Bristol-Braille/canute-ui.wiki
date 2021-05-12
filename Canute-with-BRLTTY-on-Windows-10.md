@@ -21,7 +21,7 @@ Find the Canute driver details here: [https://github.com/brltty/brltty/tree/mast
 
  - `$> brltty -d cn`
 
-(Instruction set TBA. Meanwhile please contact enquiries@bristolbraille.co.uk])
+(Instruction set TBA. Meanwhile please contact enquiries@bristolbraille.co.uk.)
 
 
 ## Instructions for developers using BRLTTY to drive Canute
