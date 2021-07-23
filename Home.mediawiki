@@ -11,11 +11,15 @@ Please email any questions not answered below to support@bristolbraille.co.uk (f
 
 * Download [[Braille Ready Files to use with Canute 360]] onto an SD card
 
+* [[Problems with your SD card]]?
+
 * [[Upgrade your Canute 360 to the latest software]]
 
 * View the [[Canute 360 Frequently Asked Questions]]
 
 * View the [[Canute 360 Technical Specification]]
+
+== Hel
 
 
 == Online tools for using with Canute 360 ==
