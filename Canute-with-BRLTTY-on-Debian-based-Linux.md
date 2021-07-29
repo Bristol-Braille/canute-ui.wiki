@@ -86,7 +86,7 @@ Save log output to ~/brltty/log.txt (optional):
 
 	-L log.txt
 
-Run is the foreground, not as a daemon (optional, useful for being able to cancel it with ctrl-c):
+Run in the foreground, not as a daemon (optional, useful for being able to cancel it with ctrl-c):
 
 	-n
 
