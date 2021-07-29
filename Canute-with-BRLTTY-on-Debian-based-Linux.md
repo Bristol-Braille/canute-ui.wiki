@@ -47,3 +47,7 @@ However if you do want to install then:
 
 	$ make install
 
+
+--------
+
+Thanks to Dave Mielke.
