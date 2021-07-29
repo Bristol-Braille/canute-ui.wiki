@@ -41,7 +41,7 @@ If the make command fails with errors something like:
 	$ ./configure
 	$ make
 
-## Install:
+# Install BRLTTY
 
 You don't need to actually install brltty as you can also just use the run-brltty script in the top-level directory of brltty's source tree. It takes the very same options, etc, but sets things up so that what's run is what you just built (with make).
 
@@ -55,7 +55,7 @@ If you regret doing that...
 
 You may have to run 'make install' as root by starting the command with 'sudo'.
 
-# Using BRLTTY with Canute
+## Start running BRLTTY with Canute
 
 First plug your Canute it to the mains (but not the PC yet) and turn it on. 
 
@@ -88,6 +88,13 @@ Run in the foreground, not as a daemon (optional, useful for being able to cance
 
 	-n
 
+When your Canute has finished starting up take a USB-A to USB-B cable (a typical printer cable), plug the USB-B connexion (the larger end) into the left side of the Canute, and the USB-A connexion into your PC.
+
+If at this stage you see the Braille message on you Canute display like...
+
+	screen not in text mode
+
+... Then, uh, something has gone wrong. Diagnosis needed. This shows up when using Linux Mint 20.04 XFCE Edition. No useful message left in log file. Answers on a postcard.
 
 --------
 
