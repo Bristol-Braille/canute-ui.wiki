@@ -70,15 +70,11 @@ If either of those commands brings up an error like...
 
 	brltty: USBFS open error: /dev/bus/usb/002/002: Permission denied
 
-... Then you may have to run it as root by starting the command with 'sudo'.
+... Then you may have to run it as root by starting the command with 'sudo', e.g.:
 
 	$ sudo ./run-brltty -b cn -L log.txt -n 
 
-.
-
-	$ sudo brltty -b cn -L log.txt -n
-
-Here's what that is doing.
+Here's what that command means...
 
 Braille device = Canute:
 
