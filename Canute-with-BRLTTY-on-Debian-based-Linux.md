@@ -72,8 +72,8 @@ If either of those commands brings up an error like...
 
 ... Then you may have to run it as root by starting the command with 'sudo'.
 
-	$ sudo ./run-brltty -b cn -L log.txt -n
-
+	$ sudo ./run-brltty -b cn -L log.txt -n 
+OR
 	$ sudo brltty -b cn -L log.txt -n
 
 Here's what that is doing.
