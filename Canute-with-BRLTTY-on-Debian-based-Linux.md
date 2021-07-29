@@ -52,4 +52,4 @@ However if you do want to install then:
 
 Thanks to Dave Mielke.
 
-Copyright [BRLTTY](http://brltty.app/contact.html)
+See [BRLTTY](http://brltty.app/contact.html)
