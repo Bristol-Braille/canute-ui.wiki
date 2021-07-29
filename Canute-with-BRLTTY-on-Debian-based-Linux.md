@@ -51,3 +51,5 @@ However if you do want to install then:
 --------
 
 Thanks to Dave Mielke.
+
+(c) [BRLTTY](http://brltty.app/contact.html)
