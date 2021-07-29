@@ -35,6 +35,8 @@ Canute can be used as a display connected to your PC. However most screen-reader
 
 Currently all these solutions require a reasonably high level of technical competence to initially set up, such as experience editing the Windows Registry.
 
+* Using [[Canute with BRLTTY on Debian-based Linux]]
+
 * Using [[Canute with BRLTTY on ChromeOS]]
 
 * Using [[Canute with BRLTTY on Windows 10]]
