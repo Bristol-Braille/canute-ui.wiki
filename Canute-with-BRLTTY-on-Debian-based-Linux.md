@@ -53,6 +53,8 @@ If you regret doing that...
 
 	$ make uninstall
 
+You may have to run 'make install' as root by starting the command with 'sudo'.
+
 # Using BRLTTY with Canute
 
 First plug your Canute it to the mains (but not the PC yet) and turn it on. 
@@ -70,9 +72,7 @@ If either of those commands brings up an error like...
 
 	brltty: USBFS open error: /dev/bus/usb/002/002: Permission denied
 
-... Then you may have to run it as root by starting the command with 'sudo', e.g.:
-
-	$ sudo ./run-brltty -b cn -L log.txt -n 
+... Then you may have to run it as root by starting the command with 'sudo'.
 
 Here's what that command means...
 
