@@ -45,3 +45,6 @@ use BrlAPI." --- D Mielke
 
 - See the [BrlAPI manual](https://brltty.app/doc/Manual-BrlAPI/English/BrlAPI.html)
 
+--------
+
+See [BRLTTY](http://brltty.app/contact.html)
