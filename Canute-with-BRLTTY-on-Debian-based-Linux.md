@@ -47,9 +47,13 @@ However if you do want to install then:
 
 	$ make install
 
+If you regret doing that...
+
+	$ make uninstall
+
 
 --------
 
-Thanks to Dave Mielke.
+All mistakes are BBT's, otherwise thanks goes to Dave Mielke.
 
 See [BRLTTY](http://brltty.app/contact.html)
