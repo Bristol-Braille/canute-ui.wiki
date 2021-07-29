@@ -21,4 +21,4 @@ Find BRLTTY here: [https://brltty.app/index.html](https://brltty.app/index.html)
 
 --------
 
-Copyright [BRLTTY](http://brltty.app/contact.html)
+See [BRLTTY](http://brltty.app/contact.html)
