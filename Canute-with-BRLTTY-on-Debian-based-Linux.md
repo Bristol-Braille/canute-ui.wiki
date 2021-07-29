@@ -36,6 +36,7 @@ If the make command fails with errors something like:
 ... Then you must be using a distro which is using mawk instead of gask. The solution:
 
 	$ sudo apt-get install gawk
+	$ ./autogen
 	$ ./configure
 	$ make
 
