@@ -18,3 +18,7 @@ Find BRLTTY here: [https://brltty.app/index.html](https://brltty.app/index.html)
 
 
 **N.B.** For instructions for developers using BRLTTY to drive Canute, see [[Canute with BRLTTY on Windows 10]].
+
+--------
+
+Copyright [BRLTTY](http://brltty.app/contact.html)
