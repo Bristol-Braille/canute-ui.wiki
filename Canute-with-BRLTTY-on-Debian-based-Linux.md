@@ -4,8 +4,9 @@ N.B. These install instructions are a work in progress and have not been vigorou
 
 ## Download the repository:
 
+	$ cd ~/
 	$ git clone https://github.com/brltty/brltty.git
-	$ cd brltty
+	$ cd ~/brltty
 
 Optional but recommended (where 6.3 is the latest release, or no lower than 6.1, when Canute was first supported):
 
@@ -51,6 +52,43 @@ However if you do want to install then:
 If you regret doing that...
 
 	$ make uninstall
+
+# Using BRLTTY with Canute
+
+First plug your Canute it to the mains (but not the PC yet) and turn it on. 
+
+Next whilst you are waiting, on your PC, run BRLTTY either as a script...
+
+	$ cd ~/brltty
+	$ ./run-brltty -b cn -L log.txt -n
+
+... Or, if you installed it, like so...
+
+	$ brltty -b cn -L log.txt -n
+
+If either of those commands brings up an error like...
+
+	brltty: USBFS open error: /dev/bus/usb/002/002: Permission denied
+
+... Then you may have to run it as root by starting the command with 'sudo'.
+
+	$ sudo ./run-brltty -b cn -L log.txt -n
+
+	$ sudo brltty -b cn -L log.txt -n
+
+Here's what that is doing.
+
+Braille device = Canute:
+
+	-b cn
+
+Save log output to ~/brltty/log.txt (optional):
+
+	-L log.txt
+
+Run is the foreground, not as a daemon (optional, useful for being able to cancel it with ctrl-c):
+
+	-n
 
 
 --------
