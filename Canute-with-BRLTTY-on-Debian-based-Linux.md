@@ -94,7 +94,7 @@ If at this stage you see the Braille message on you Canute display like...
 
 	screen not in text mode
 
-... Then, uh, something has gone wrong. Diagnosis needed. This shows up when using Linux Mint 20.04 XFCE Edition. No useful message left in log file. Answers on a postcard.
+... Then you're using a graphical console but not running Orca. Switch to a text console (ctrl-alt-F2) and it should work.
 
 --------
 
