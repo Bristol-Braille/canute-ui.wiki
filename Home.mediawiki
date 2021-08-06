@@ -29,11 +29,22 @@ Please email any questions not answered below to support@bristolbraille.co.uk (f
 * [https://robobraille.org/ Use RoboBraille's free online transcription service with its Canute setting]
 
 
-== Using Canute as a display with PCs ==
+== Distribution and returns ==
 
-Canute can be used as a display connected to your PC. However most screen-reader software has not yet been updated to work with multiline displays. We are working with screen-reader developers to change this and coming up with some very exciting use-cases. See below for the latest screen-reader support for your Canute.
+* View the [http://www.bristolbraille.co.uk/warranty Canute 360 Warranty]
 
-Currently all these solutions require a reasonably high level of technical competence to initially set up, such as experience editing the Windows Registry.
+* Contact details for [http://bristolbraille.co.uk/order.htm Canute 360 distributors]
+
+== Developing for Canute ==
+
+* [[Developing for the Canute protocol]]
+
+
+=== Using Canute as a display with PCs ===
+
+Canute can be used as a display connected to your PC. However most screen-reader software has not yet been updated to work with multiline displays. We are working with screen-reader developers to change this and coming up with some very exciting use-cases. See below for the latest screen-reader support for your Canute. 
+
+*Therefore at present Canute-as-a-display is only recommended for use by developers.* Currently all these solutions require a reasonably high level of technical competence to initially set up, such as experience editing the Windows Registry.
 
 * Using [[Canute with BRLTTY on Debian-based Linux]]
 
@@ -43,12 +54,6 @@ Currently all these solutions require a reasonably high level of technical compe
 
 * Using [[Canute with Duxbury DBT on Windows 10]]
 
-
-== Distribution and returns ==
-
-* View the [http://www.bristolbraille.co.uk/warranty Canute 360 Warranty]
-
-* Contact details for [http://bristolbraille.co.uk/order.htm Canute 360 distributors]
 
 
 == Editing a Wiki ==
