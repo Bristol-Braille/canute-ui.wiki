@@ -15,8 +15,9 @@ For reference (please credit if you find any of the following useful in writing 
 - [brltty/Drivers/Braille/Canute/brldefs-cn.h](https://github.com/brltty/brltty/blob/master/Drivers/Braille/Canute/brldefs-cn.h)
 - [brltty/Drivers/Braille/Canute/braille.c](https://github.com/brltty/brltty/blob/master/Drivers/Braille/Canute/braille.c)
 
-## Definitions
-
 ## Framing
+
+## Commands
+
 
 
