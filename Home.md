@@ -1,4 +1,4 @@
-[http://bristolbraille.co.uk/ Return to the Bristol Braille Technology CIC website &crarr;]
+[Return to the Bristol Braille Technology CIC website &crarr;](http://bristolbraille.co.uk/)
 
 ## Canute 360 Customer Support
 
