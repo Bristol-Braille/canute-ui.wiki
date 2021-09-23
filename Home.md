@@ -1,11 +1,11 @@
 [http://bristolbraille.co.uk/ Return to the Bristol Braille Technology CIC website &crarr;]
 
-= Canute 360 Customer Support =
+## Canute 360 Customer Support
 
 Please email any questions not answered below to support@bristolbraille.co.uk (for support using your Canute 360) or enquiries@bristolbraille.co.uk (for anything else).
 
 
-== Using your Canute 360 ==
+## Using your Canute 360
 
 * Start by familiarising yourself with the [[Canute 360 User Manual]]
 
@@ -19,28 +19,26 @@ Please email any questions not answered below to support@bristolbraille.co.uk (f
 
 * View the [[Canute 360 Technical Specification]]
 
-== Hel
+
+## Online tools for using with Canute 360 
+
+* [Canute Word Search Maker from AT Guys](http://www.atguys.com/canutetools/wordfind.htm)
+
+* [Use RoboBraille's free online transcription service with its Canute setting](https://robobraille.org/)
 
 
-== Online tools for using with Canute 360 ==
+## Distribution and returns
 
-* [http://www.atguys.com/canutetools/wordfind.htm Canute Word Search Maker from AT Guys]
+* View the [Canute 360 Warranty](http://www.bristolbraille.co.uk/warranty)
 
-* [https://robobraille.org/ Use RoboBraille's free online transcription service with its Canute setting]
+* Contact details for [Canute 360 distributors](http://bristolbraille.co.uk/order.htm)
 
-
-== Distribution and returns ==
-
-* View the [http://www.bristolbraille.co.uk/warranty Canute 360 Warranty]
-
-* Contact details for [http://bristolbraille.co.uk/order.htm Canute 360 distributors]
-
-== Developing for Canute ==
+## Developing for Canute
 
 * [[Developing for the Canute protocol]]
 
 
-=== Using Canute as a display with PCs ===
+## Using Canute as a display with PCs 
 
 Canute can be used as a display connected to your PC. However most screen-reader software has not yet been updated to work with multiline displays. We are working with screen-reader developers to change this and coming up with some very exciting use-cases. See below for the latest screen-reader support for your Canute. 
 
@@ -55,9 +53,8 @@ Canute can be used as a display connected to your PC. However most screen-reader
 * Using [[Canute with Duxbury DBT on Windows 10]]
 
 
-
-== Editing a Wiki ==
+## Editing a Wiki
 
 * Please email enquiries@bristolbraille.co.uk if you have a contribution you would like to add to the Canute 360 wiki, or if you would like to be given editing rights over the Wiki.
 
-* Consult the [//meta.wikimedia.org/wiki/Help:Contents User's Guide] for information on using the wiki software.
+* Consult the [User's Guide](//meta.wikimedia.org/wiki/Help:Contents) for information on using the wiki software.
