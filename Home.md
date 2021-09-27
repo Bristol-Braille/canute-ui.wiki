@@ -2,8 +2,6 @@
 
 Please email any questions not answered below to support@bristolbraille.co.uk (for support using your Canute 360) or enquiries@bristolbraille.co.uk (for anything else).
 
-> Click here to [return to the Bristol Braille Technology CIC website &crarr;](http://bristolbraille.co.uk/)
-
 ## Using your Canute 360
 
 * Start by familiarising yourself with the [[Canute 360 User Manual]]
@@ -58,4 +56,4 @@ Canute can be used as a display connected to your PC. However most screen-reader
 
 * Consult the [User's Guide](//meta.wikimedia.org/wiki/Help:Contents) for information on using the wiki software.
 
-> Click here to [return to the Bristol Braille Technology CIC website &crarr;](http://bristolbraille.co.uk/)
+> This support repository is hosted on [Bristol Braille's Github wiki &crarr;](https://https://github.com/Bristol-Braille/canute-ui/wiki) and mirrored on [the Bristol Braille Technology CIC website &crarr;](http://bristolbraille.org/)
