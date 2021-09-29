@@ -26,9 +26,9 @@ Please email any questions not answered below to support@bristolbraille.co.uk (f
 
 ## Distribution and returns
 
-* View the [Canute 360 Warranty](http://www.bristolbraille.co.uk/warranty)
+* View the [Canute 360 Warranty](http://www.bristolbraille.org/warranty)
 
-* Contact details for [Canute 360 distributors](http://bristolbraille.co.uk/order.htm)
+* Contact details for [Canute 360 distributors](http://bristolbraille.org/order.htm)
 
 ## Developing for Canute
 
