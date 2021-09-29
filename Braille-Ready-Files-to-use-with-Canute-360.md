@@ -1,7 +1,7 @@
 Books loaded onto Canute 360 on release
 ========================================
 
-http://bristolbraille.co.uk/shared/canute_books/2020-02-26_release_books.zip
+http://bristolbraille.org/shared/canute_books/2020-02-26_release_books.zip
 
 Contains:
 
