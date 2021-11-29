@@ -19,7 +19,7 @@ Please email any questions not answered below to support@bristolbraille.co.uk (f
 
 ## Online tools for using with Canute 360 
 
-* [Canute Word Search Maker from AT Guys](http://www.atguys.com/canutetools/wordfind.htm)
+<!--* [Canute Word Search Maker from AT Guys](http://www.atguys.com/canutetools/wordfind.htm)-->
 
 * [Use RoboBraille's free online transcription service with its Canute setting](https://robobraille.org/)
 
@@ -52,7 +52,7 @@ Canute can be used as a display connected to your PC. However most screen-reader
 
 ## About this support repository
 
-* This support repository is hosted on [Bristol Braille's Github wiki &crarr;](https://https://github.com/Bristol-Braille/canute-ui/wiki) and mirrored on [the Bristol Braille Technology CIC website &crarr;](http://bristolbraille.org/)
+* This support repository is hosted on [Bristol Braille's Github wiki &crarr;](https://github.com/Bristol-Braille/canute-ui/wiki) and mirrored on [the Bristol Braille Technology CIC website &crarr;](http://bristolbraille.org/)
 
 * Please email enquiries@bristolbraille.co.uk if you have a contribution you would like to add to the Canute 360 wiki or if you would like to be given editing rights to the Wiki.
 
