@@ -94,7 +94,13 @@ If at this stage you see the Braille message on you Canute display like...
 
 	screen not in text mode
 
-... Then you're using a graphical console but not running Orca. Switch to a text console (ctrl-alt-F2) and it should work.
+... Then you're using a graphical console. Switch to a text console (ctrl-alt-F2) and it should work.
+
+## Running BRLTTY within GUI terminal windows
+
+This is answered on the BRLTTY documentation, at the bottom of the page under 'Reading the Screen': [https://brltty.app/doc/X11.html](https://brltty.app/doc/X11.html)
+
+In short, you can run a second instance of BRLTTY to act as a screen-reader for the GUI terminal.
 
 --------
 
