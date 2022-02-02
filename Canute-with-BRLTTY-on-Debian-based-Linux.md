@@ -41,7 +41,7 @@ If the make command fails with errors something like:
 	$ ./configure
 	$ make
 
-# Install BRLTTY
+## Install BRLTTY
 
 You don't need to actually install brltty as you can also just use the run-brltty script in the top-level directory of brltty's source tree. It takes the very same options, etc, but sets things up so that what's run is what you just built (with make).
 
