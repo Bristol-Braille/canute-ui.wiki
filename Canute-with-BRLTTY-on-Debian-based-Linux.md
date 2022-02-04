@@ -96,6 +96,33 @@ If at this stage you see the Braille message on you Canute display like...
 
 ... Then you're using a graphical console. Switch to a text console (ctrl-alt-F2) and it should work.
 
+## Setting up the text-mode console
+
+Assuming you are in the console (without GUI, via ctrl+2):
+
+### Maximise resolution
+
+Optional 1st step for sighted and low-vision users:
+
+	$ sudo dpkg-reconfigure console-setup
+
+Choose your encoding, for e.g. UTF-8 and Latin 1.
+
+Then choose the font. For clearest text choose:
+
+	TerminusBold 16x32
+
+### Configure terminal output to match the Canute 360 display
+
+	$ stty cols 40
+	$ sttyl rows 9
+
+At this point Canute will only be show one line of text. Help BRLTTY out by restarting your session
+
+	$ exit
+
+Then log in again and BRLTTY will be outputting nine lines to the Canute (if there are nine lines to output).
+
 ## Running BRLTTY within GUI terminal windows
 
 This is answered on the BRLTTY documentation, at the bottom of the page under 'Reading the Screen': [https://brltty.app/doc/X11.html](https://brltty.app/doc/X11.html)
