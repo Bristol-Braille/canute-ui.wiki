@@ -151,7 +151,7 @@ or performance of any third party Braille translation service.
 Transferring Braille files to Canute 360 with an SD card
 --------------------------------------------------------
 
-To get a file onto Canute 360, you will need an SD card. Your Canute should always have an SD card in it as that is your personal library and where Canute saves its current page and system options like language.
+To get a file onto Canute 360, you will need an SD card. Your Canute should always have an SD card in it as that is your personal library and where Canute saves its current page and system options like language. SD cards can be either SD or SDHC, but not SDXC or SDUC. They should be formatted to FAT32, but not FAT16, exFAT or any other format.
 
 Copy and paste the file onto the SD card. Do not use folders, simply copy and paste files directly onto the SD card. Support for folders is coming in a future firmware upgrade.
 
@@ -327,7 +327,7 @@ software updates for Canute 360 to fix any issues; improve performance,
 or add additional features.
 
 Each update will come with installation instructions. To install an
-update, you will require an empty USB stick or FAT32 format SD card. Most smaller capacity SD cards will be FAT32 format. For full installation instructions, consult the readme document packaged with your software
+update, you will require an empty USB stick or FAT32 formatted SD card. SD cards can be either SD or SDHC, but not SDXC or SDUC. Most smaller capacity SD cards will be FAT32 format. For full installation instructions, consult the readme document packaged with your software
 update.
 
 Important Safety Information
