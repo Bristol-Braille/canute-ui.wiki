@@ -43,7 +43,7 @@ Download the zip file above to your local PC.
 
 Extract the all three files from the zip, titled 'README.txt', 'sysupgrade' and 'system-v1.3.19.squashfs' (total of ~345MiB).
 
-Copy all these files onto an empty FAT32 formatted USB stick or SD card ("the medium"). If in doubt use a small-volume USB stick as these are most likely to be formatted as FAT32.
+Copy all these files onto an empty FAT32 formatted USB stick or SD card ("the medium"), not FAT16, exFAT or any other format. If in doubt use a small-volume USB stick as these are most likely to be formatted as FAT32. If using an SD card you then you can useSD or SDHC, but not SDXC or SDUC. 
 
 Ensure your Canute 360 is turned off. 
 
