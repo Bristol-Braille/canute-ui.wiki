@@ -1,6 +1,6 @@
 Caveat lector: Accessing the internal hardware may invalidate your warranty. It may also make it hard or impossible to diagnose or repair the machine remotely. It is very easy to damage a component once the back is off. Therefore this section is only intended for developers who are under agreement with BBT. We strongly advise against individual owners attempting any of this and will not guarantee any support for those who do. This advice has not been tested outside of BBT in-house.
 
-# How to access the micro sd card for the Raspberry Pi Zero
+# How to access the micro SD card for the Raspberry Pi Zero
 
 First remove the back panel according to the instructions you received as part of your remote repairs manual.
 
