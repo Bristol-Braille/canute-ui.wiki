@@ -30,11 +30,6 @@ Please email any questions not answered below to support@bristolbraille.co.uk (f
 
 * Contact details for [Canute 360 distributors](http://bristolbraille.org/shop.htm)
 
-## Developing for Canute
-
-* [[Developing for the Canute protocol]]
-
-
 ## Using Canute as a display with PCs 
 
 Canute can be used as a display connected to your PC. However most screen-reader software has not yet been updated to work with multiline displays. We are working with screen-reader developers to change this and coming up with some very exciting use-cases. See below for the latest screen-reader support for your Canute. 
@@ -48,6 +43,13 @@ Canute can be used as a display connected to your PC. However most screen-reader
 * Using [[Canute with BRLTTY on Windows 10]]
 
 * Using [[Canute with Duxbury DBT on Windows 10]]
+
+## Developing for Canute
+
+Caveat lector: Updating the software, firmware or accessing the internal hardware may invalidate your warranty. It may also be hard or impossible to diagnose or repair the machine remotely. It is possible to brick a Canute by making changes to software or firmware. This section is only intended for developers who are under agreement with BBT.
+
+* [[Developing for the Canute protocol]]
+* [[Accessing the Micro-SD from the Raspberry Pi Zero]]
 
 
 ## About this support repository
