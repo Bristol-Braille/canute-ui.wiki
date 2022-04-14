@@ -19,6 +19,8 @@ Please email any questions not answered below to support@bristolbraille.co.uk (f
 
 ## Online tools for using with Canute 360 
 
+* Do you only have EuroBraille encoded BRFs? Follow instructions for getting Canute compatible files: [[EuroBraille and Canute]]
+
 <!--* [Canute Word Search Maker from AT Guys](http://www.atguys.com/canutetools/wordfind.htm)-->
 
 * [Use RoboBraille's free online transcription service with its Canute setting](https://robobraille.org/)
