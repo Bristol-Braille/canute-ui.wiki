@@ -8,9 +8,7 @@ Otherwise we recommend using [https://RoboBraille.org/](https://RoboBraille.org/
 
 Click, 'Convert a file', upload your document, select 'Braille' as target format, then specify these options:
 
-Language:    e.g. German
-Contraction level:    e.g. Kurzschrift 6 punkt
-Export format:    Canute360
+Language: *e.g. German*. Contraction level: *e.g. Kurzschrift 6 punkt*. Export format: *Canute360*.
 
 And give it your email address. You will then be emailed a PEF format. Be sure to check your spam folder.
 
