@@ -10,6 +10,6 @@ Click, 'Convert a file', upload your document, select 'Braille' as target format
 
 Language: *e.g. German*. Contraction level: *e.g. Kurzschrift 6 punkt*. Export format: *Canute360*.
 
-And give it your email address. You will then be emailed a PEF format. Be sure to check your spam folder.
+And give it your email address. You will then be emailed a PEF file. Be sure to check your spam folder. Download it, rename it to a descriptive file name, and copy it to your Canute library card or USB stick.
 
 If you find RoboBraille useful please consider donating to the free service with Paypal. BBT has no affiliation with RoboBraille but we think they provide a useful service to many people.
