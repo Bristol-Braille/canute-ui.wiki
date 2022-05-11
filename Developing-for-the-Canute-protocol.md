@@ -4,6 +4,9 @@ Developers can implement support for Canute [using BRLTTY's BrlAPI](https://gith
 
 To implement support for the Canute protocol directly, without BrlAPI, see *framing* and *commands* below.
 
+## USB identifiers
+
+VID: 16C0, PID: 05E1. These are: Van Ooijen Technische Informatica Free shared USB VID/PID pair for CDC devices. They are free to use so could be used by other devices.
 
 ## Protocol
 
