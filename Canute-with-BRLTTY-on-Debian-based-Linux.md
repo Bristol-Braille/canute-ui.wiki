@@ -16,7 +16,7 @@ Check if you have BRLTTY installed and its version:
 
 If BRLTTY is not installed:
 
-	$ sudo apt-get install brltty
+	$ sudo apt install brltty
 
 Check version again:
 
@@ -24,7 +24,7 @@ Check version again:
 
 If your version number is less than 6.1 then uninstall:
 
-	$ sudo apt-get remove brltty
+	$ sudo apt remove brltty
 
 And follow the instructions below to compile from source.
 
@@ -36,9 +36,9 @@ And follow the instructions below to compile from source.
 	$ git clone https://github.com/brltty/brltty.git
 	$ cd ~/brltty
 
-Optional but recommended (where 6.3 is the latest release, or no lower than 6.1, when Canute was first supported):
+Optional but recommended (where 6.4.1 is [the latest release](https://github.com/brltty/brltty/tags), or no lower than 6.1, when Canute was first supported):
 
-	$ git checkout BRLTTY-6.4
+	$ git checkout BRLTTY-6.4.1
 
 #### Configure and make:
 
