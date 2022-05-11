@@ -2,7 +2,35 @@
 
 N.B. These install instructions are a work in progress and have not been vigorously tested by BBT.
 
-## Download the repository:
+## Installing the right version of BRLTTY
+
+Canute is supported on BRLTTY version 6.1 and above. Your distribution's repos may have a version of BRLTTY that is new enough, so for less experienced Linux users we suggest using that version. However support has been improved since version 6.1 so for technically confident users we suggest downloading and compiling Canute from source. 
+
+Be aware that these processes will change BRLTTY across your system, so if you use it for other purposes, or other programs use BRLTTY, then you should consider this before making changes.
+
+### Downloading BRLTTY from the distro repos
+
+Check if you have BRLTTY installed and its version:
+
+	$ brltty -v
+
+If BRLTTY is not installed:
+
+	$ sudo apt-get install brltty
+
+Check version again:
+
+	$ brltty -v
+
+If your version number is less than 6.1 then uninstall:
+
+	$ sudo apt-get remove brltty
+
+And follow the instructions below to compile from source.
+
+### Compiling BRLTTY from source
+
+#### Download the repository:
 
 	$ cd ~/
 	$ git clone https://github.com/brltty/brltty.git
@@ -10,9 +38,9 @@ N.B. These install instructions are a work in progress and have not been vigorou
 
 Optional but recommended (where 6.3 is the latest release, or no lower than 6.1, when Canute was first supported):
 
-	$ git checkout BRLTTY-6.3
+	$ git checkout BRLTTY-6.4
 
-## Configure and make:
+#### Configure and make:
 
 	$ ./autogen
 
@@ -41,7 +69,7 @@ If the make command fails with errors something like:
 	$ ./configure
 	$ make
 
-## Install BRLTTY
+#### Install BRLTTY
 
 You don't need to actually install brltty as you can also just use the run-brltty script in the top-level directory of brltty's source tree. It takes the very same options, etc, but sets things up so that what's run is what you just built (with make).
 
@@ -98,7 +126,7 @@ If at this stage you see the Braille message on you Canute display like...
 
 ## Setting up the text-mode console
 
-Assuming you are in the console (without GUI, via ctrl+2):
+Assuming you are in the text mode console (without GUI, via ctrl+F2):
 
 ### Maximise resolution
 
@@ -115,7 +143,7 @@ Then choose the font. For clearest text choose:
 ### Configure terminal output to match the Canute 360 display
 
 	$ stty cols 40
-	$ sttyl rows 9
+	$ stty rows 9
 
 At this point Canute will only be show one line of text. Help BRLTTY out by restarting your session
 
