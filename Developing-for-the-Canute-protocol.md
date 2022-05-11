@@ -1,6 +1,6 @@
 # Developing for the Canute protocol
 
-Developers can implement support for Canute [using BRLTTY's BrlAPI](https://github.com/Bristol-Braille/canute-ui/wiki#using_canute_as_a_display_with_pcs). 
+Developers can implement support for Canute [using BRLTTY's BrlAPI](https://github.com/Bristol-Braille/canute-ui/wiki#using-canute-as-a-display-with-pcs). 
 
 To implement support for the Canute protocol directly, without BrlAPI, see *framing* and *commands* below.
 
