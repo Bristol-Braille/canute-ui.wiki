@@ -1,6 +1,6 @@
 ## Canute 360 Customer Support
 
-Please email any questions not answered below to support@bristolbraille.org (for support using your Canute 360) or enquiries@bristolbraille.co.uk (for anything else).
+Please email any questions not answered below to support@bristolbraille.org (for support using your Canute 360) or enquiries@bristolbraille.org (for anything else).
 
 ## Using your Canute 360
 
