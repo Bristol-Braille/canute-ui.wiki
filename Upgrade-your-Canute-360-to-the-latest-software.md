@@ -26,7 +26,7 @@ After you have applied this upgrade your Canute will be on version 1.3.19.
 Download link
 ---------------------------------------
 
-http://bristolbraille.org/upgrades/20200204_canute_360_upgrade.zip
+[https://bristolbraille.org/upgrades/20200204_canute_360_upgrade.zip]([https://bristolbraille.org/upgrades/20200204_canute_360_upgrade.zip)
 
 List of files to extract from the zip:
 * 'README.txt'
