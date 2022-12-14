@@ -2,7 +2,7 @@ Caveat lector: Accessing the internal hardware may invalidate your warranty. It 
 
 # How to access the micro SD card for the Raspberry Pi Zero
 
-First remove the back panel according to the instructions you received as part of your remote repairs manual.
+Turn the Canute off, unplug it and --- if it has been recently used --- leave it at least five minutes to allow the main PCB to cool down. First remove the back panel according to the instructions you received as part of your remote repairs manual.
 
 The Raspberry Pi Zero is in the top left corner, if the Canute is up side down and the front three buttons are on on the face facing away from you.
 
