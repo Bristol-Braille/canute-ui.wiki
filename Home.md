@@ -54,7 +54,7 @@ Canute can be used as a display connected to your PC. However most screen-reader
 
 ### Intrusive
 
-Caveat lector: Updating the software, firmware or accessing the internal hardware may invalidate your warranty. It may also be hard or impossible to diagnose or repair the machine remotely. It is possible to brick a Canute by making changes to software or firmware. This section is only intended for developers who are under agreement with BBT.
+Caveat lector: Creating custom updates for the software, firmware or accessing the internal hardware may invalidate your warranty. It may also be hard or impossible to diagnose or repair the machine remotely. It is possible to brick a Canute by making changes to software or firmware. This section is only intended for developers who are under agreement with BBT.
 
 * [[Changing the Canute's BRF ASCII encoding]]
 
