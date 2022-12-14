@@ -5,7 +5,7 @@ Please email any questions not answered below to support@bristolbraille.org (for
 ## Using your Canute 360
 
 * Start by familiarising yourself with the [[Canute 360 User Manual]]
-
+127335
 * Download [[Braille Ready Files to use with Canute 360]] onto an SD card
 
 * [[Problems with your SD card]]?
@@ -55,6 +55,10 @@ Canute can be used as a display connected to your PC. However most screen-reader
 ### Intrusive
 
 Caveat lector: Updating the software, firmware or accessing the internal hardware may invalidate your warranty. It may also be hard or impossible to diagnose or repair the machine remotely. It is possible to brick a Canute by making changes to software or firmware. This section is only intended for developers who are under agreement with BBT.
+
+* [[Changing the Canute's BRF ASCII encoding]]
+
+* [[Making changes to the Canute's software]]
 
 * [[Accessing the micro-SD for the Raspberry Pi Zero]]
 
