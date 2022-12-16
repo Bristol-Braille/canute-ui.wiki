@@ -14,9 +14,9 @@ https://github.com/Bristol-Braille/canute-ui/blob/master/ui/braille.py#L117
 
 You will need to decide the encoding you wish to change it to. We recommend looking at the [*.dis* table files in the LibLouis project](https://github.com/liblouis/liblouis/tree/master/tables). For two examples:
 
- - [The North American Braille ASCII Code (same as the default on in the Canute](https://github.com/liblouis/liblouis/blob/master/tables/en-us-brf.dis)
+ - [The North American Braille ASCII Code (same as the default on in the Canute).](https://github.com/liblouis/liblouis/blob/master/tables/en-us-brf.dis)
 
- - [The German Eurobraille Display Table, used in Germany for 6-dot Braille BRFs](https://github.com/liblouis/liblouis/blob/master/tables/de-eurobrl6.dis)
+ - [The German Eurobraille Display Table, used in Germany for 6-dot Braille BRFs.](https://github.com/liblouis/liblouis/blob/master/tables/de-eurobrl6.dis)
 
 Be sure to only use a 6-dot code. If you, for example, wanted to change Canute to interpret BRF files as German 6-dot EuroBraille then you would need to order to letters in a single string according to the dot pattern in the Unicode Braille string above. This can be done manually or by writing a custom script.
 
