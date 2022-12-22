@@ -55,7 +55,9 @@ https://github.com/bristol-braille/canute-ui/blob/master/ui/locale/en_GB.UTF-8%4
 
 As they will see it needs to have the 'msgstr' entries filled in with
 Unicode Braille characters, with line breaks so they don't go over 40
-cells. It is important that the Braille lines do not exceed 40 cells 
+cells. 
+
+It is important that the Braille lines do not exceed 40 cells 
 (characters) or they will not show up properly on the Canute, which does
 not line wrap incorrectly formatted text.
 
