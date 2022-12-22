@@ -4,8 +4,10 @@ Please email any questions not answered below to support@bristolbraille.org (for
 
 ## Using your Canute 360
 
-* Start by familiarising yourself with the [[Canute 360 User Manual]]
-127335
+* Start by familiarising yourself with the [[Canute 360 User Manual]] (in English)
+
+* Read the [[English Quick start guide]]
+
 * Download [[Braille Ready Files to use with Canute 360]] onto an SD card
 
 * [[Problems with your SD card]]?
@@ -48,6 +50,8 @@ Canute can be used as a display connected to your PC. However most screen-reader
 
 ## Developing for Canute
 
+* [[Translating Canute into other languages and Braille codes]]
+
 ### Non-intrusive
 
 * [[Developing for the Canute protocol]]
@@ -55,8 +59,6 @@ Canute can be used as a display connected to your PC. However most screen-reader
 ### Intrusive
 
 Caveat lector: Creating custom updates for the software, firmware or accessing the internal hardware may invalidate your warranty. It may also be hard or impossible to diagnose or repair the machine remotely. It is possible to brick a Canute by making changes to software or firmware. This section is only intended for developers who are under agreement with BBT.
-
-* [[Translating Canute into other languages and Braille codes]]
 
 * [[Changing the Canute's BRF ASCII encoding]]
 
