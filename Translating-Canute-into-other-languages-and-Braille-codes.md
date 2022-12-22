@@ -39,10 +39,11 @@ See the English version here: [[English Quick-start guide]] for Brailling.
 
 Next and most complex is the user interface localisation. This process is 
 technical and requires understanding of the Canute's software and making
-intrusive changes to the Canute's system. Your translator/transcribers will 
-need to be familiar with industry standard POT/PO files (see below).
+intrusive changes to the Canute's system. 
 
-We use the common system of POT/PO files. Please check that your translators
+Your translator/transcribers will 
+need to be familiar with industry standard POT/PO files (see below). 
+Please check that your translators
 are familiar with them before assigning them the work. 
 
 Here is the source POT (PO template) file they will need to download to work from:
@@ -50,7 +51,9 @@ https://github.com/Bristol-Braille/canute-ui/blob/master/ui/locale/canute.pot
 
 And here is an example of a completed PO file for Uncontracted Unified
 English Braille:
-https://github.com/Bristol-Braille/canute-ui/blob/master/ui/locale/en_GB.UTF-8%40ueb1/LC_MESSAGES/canute.po
+https://github.com/Bristol-Braille
+
+We use the common system of POT/PO files/canute-ui/blob/master/ui/locale/en_GB.UTF-8%40ueb1/LC_MESSAGES/canute.po
 
 As they will see it needs to have the 'msgstr' entries filled in with
 Unicode Braille characters, with line breaks so they don't go over 40
