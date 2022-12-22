@@ -1,3 +1,5 @@
+# Overview
+
 Canute 360 is designed as a 'dumb' e-book reader first and foremost, i.e. without smart features such as live conversion to Braille from non-Braille sources. As such Canute can support book files in any language or code so long as they are encoded in US BRL ASCII and stored in BRF files (see [[Changing the Canute's BRF ASCII encoding]]). 
 
 By default Canute loads into Unified English Braille Grade 2 and comes pre-loaded with UEB Grade 1 as an alternative. It is simple enough to learn how to use Canute and in a pinch it is possible to memorise the key commands to move between books without being fluent in the language.
