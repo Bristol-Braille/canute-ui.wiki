@@ -51,9 +51,7 @@ https://github.com/Bristol-Braille/canute-ui/blob/master/ui/locale/canute.pot
 
 And here is an example of a completed PO file for Uncontracted Unified
 English Braille:
-https://github.com/Bristol-Braille
-
-We use the common system of POT/PO https://github.com/bristol-braille/canute-ui/blob/master/ui/locale/en_GB.UTF-8%40ueb1/LC_MESSAGES/canute.po
+https://github.com/bristol-braille/canute-ui/blob/master/ui/locale/en_GB.UTF-8%40ueb1/LC_MESSAGES/canute.po
 
 As they will see it needs to have the 'msgstr' entries filled in with
 Unicode Braille characters, with line breaks so they don't go over 40
