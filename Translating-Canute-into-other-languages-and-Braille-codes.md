@@ -62,6 +62,13 @@ It is important that the Braille lines do not exceed 40 cells
 not line wrap incorrectly formatted text.
 
 Once a new PO has been generated in your chosen language and code it will 
-need to be loaded into the Canute. If you are a distributor can help with
-this process. For doing it yourself please see 
+need to be loaded into the Canute. This is not as simple as adding a new PO
+file in; the existing POT and PO files will need to be adjusted too to reflect
+the new language/code option in the language menu.
+
+If you are a distributor we can help with
+this process, either for loading onto existing machines you have as an upgrade 
+or for adding to future machines before you receive them. 
+
+For doing it yourself as an individual please see 
 [[Making changes to the Canute's software]].
