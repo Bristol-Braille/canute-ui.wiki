@@ -61,6 +61,11 @@ It is important that the Braille lines do not exceed 40 cells
 (characters) or they will not show up properly on the Canute, which does
 not line wrap incorrectly formatted text.
 
+Please see this README file for instructions on generating PO files for
+the Canute 360 (it can be done by other means but the method described
+therein is preferable): 
+https://github.com/Bristol-Braille/canute-ui/tree/master/ui/locale
+
 Once a new PO has been generated in your chosen language and code it will 
 need to be loaded into the Canute. This is not as simple as adding a new PO
 file in; the existing POT and PO files will need to be adjusted too to reflect
