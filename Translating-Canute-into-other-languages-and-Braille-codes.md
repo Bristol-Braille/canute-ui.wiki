@@ -42,7 +42,7 @@ technical and requires understanding of the Canute's software and making
 intrusive changes to the Canute's system. 
 
 Your translator/transcribers will 
-need to be familiar with industry standard POT/PO files (see below). 
+need to be familiar with industry standard POT/PO/MO files (see below). 
 Please check that your translators
 are familiar with them before assigning them the work. 
 
