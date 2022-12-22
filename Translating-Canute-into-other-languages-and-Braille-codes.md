@@ -61,4 +61,7 @@ cells. It is important that the Braille lines do not exceed 40 cells
 (characters) or they will not show up properly on the Canute, which does
 not line wrap incorrectly formatted text.
 
-
+Once a new PO has been generated in your chosen language and code it will 
+need to be loaded into the Canute. If you are a distributor can help with
+this process. For doing it yourself please see 
+[[Making changes to the Canute's software]].
