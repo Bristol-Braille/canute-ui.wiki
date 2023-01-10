@@ -2,6 +2,8 @@
 
 **This copy is revision no.: 2021-10-06**
 
+(For screen-reader users see the version without Braille dot pattern guides: [Canute 360 User Manual Dotless].)
+
 Introduction
 ------------
 
