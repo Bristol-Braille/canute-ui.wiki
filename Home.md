@@ -50,8 +50,6 @@ Canute can be used as a display connected to your PC. However most screen-reader
 
 ## Developing for Canute
 
-* [[Translating Canute into other languages and Braille codes]]
-
 ### Non-intrusive
 
 * [[Developing for the Canute protocol]]
@@ -61,6 +59,8 @@ Canute can be used as a display connected to your PC. However most screen-reader
 Caveat lector: Creating custom updates for the software, firmware or accessing the internal hardware may invalidate your warranty. It may also be hard or impossible to diagnose or repair the machine remotely. It is possible to brick a Canute by making changes to software or firmware. This section is only intended for developers who are under agreement with BBT.
 
 * [[Changing the Canute's BRF ASCII encoding]]
+
+* [[Translating Canute into other languages and Braille codes]]
 
 * [[Making changes to the Canute's software]]
 
