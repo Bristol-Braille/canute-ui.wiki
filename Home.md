@@ -40,6 +40,8 @@ Canute can be used as a display connected to your PC. However most screen-reader
 
 *Therefore at present Canute-as-a-display is only recommended for use by developers.* Currently all these solutions require a reasonably high level of technical competence to initially set up, such as experience editing the Windows Registry.
 
+* Using the custom [[Canute installer for Raspberry Pis]]
+
 * Using [[Canute with BRLTTY on Debian-based Linux]]
 
 * Using [[Canute with BRLTTY on ChromeOS]]
