@@ -4,7 +4,8 @@ Just a quick note that you can add a new WiFi network without taking the SD card
 
 The file will look something like this. You can add as many networks as you need.
 
-`    ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
+`
+    ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
     update_config=1
     country=GB
 
@@ -19,4 +20,5 @@ The file will look something like this. You can add as many networks as you need
         ssid="Enter_Network_Name_Here"
         psk="Your_Password_Here"
         key_mgmt=WPA-PSK
-    }`
+    }
+`
