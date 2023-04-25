@@ -18,7 +18,7 @@ Please email any questions not answered below to support@bristolbraille.org (for
 
 * View the [[Canute 360 Technical Specification]]
 
-* Problems with your Canute 360? [[Try diagnosing your Canute 360]]
+* Problems with your Canute 360? Try [[diagnosing your Canute 360]]
 
 
 ## Online tools for using with Canute 360 
