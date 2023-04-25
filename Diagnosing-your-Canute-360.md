@@ -1,6 +1,3 @@
-% Diagnosing your Canute 360
-% Ed Rogers, Bristol Braille Technology CIC
-% Updated 2021-01-11
 
 We hope you are enjoying your Canute 360. However if you are on this page then you may be having errors, and we're sorry to hear that.
 
