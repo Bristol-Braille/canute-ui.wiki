@@ -27,15 +27,15 @@ For example see [two manually created tactile graphical files in a ZIP file here
 When you are making tactile graphics like this for the Canute we suggest not doing conventional "dotty graphics" as the Canute has a wide line spacing (a bit like interline Braille). Instead it is better to use Braille letters to convey meaning in physical space, so for example below I am creating a room which tells we where walls are with all six dots ("=" in BRF code), windows with "w", a table with "t", doors with "d".
 
 ```
-===www==
+====www====
 
-=  ttt =
+=   ttt   =
 
-d      =
+d         =
 
-=      =
+=         =
 
-===d====
+====d======
 ```
 
 This demonstrates that the table is in front of the window on the North side of the room, that there are two doors, one on the West, one on the South. You can then include a key, either on the left side (as with the Counties and Union Jack examples) or on the page above the drawing if you want to use the full width. We always suggest having at least one page of title and/or explanatory text in plain Braille before moving on to any complex tactile graphics.
