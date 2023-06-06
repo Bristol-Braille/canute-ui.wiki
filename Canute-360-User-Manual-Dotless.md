@@ -1,8 +1,8 @@
 **N.B. The online version of the manual at [https://bristolbraille.org/support-Home.htm](https://bristolbraille.org/support-Home.htm) is updated periodically and may be newer than the print or BRF copy that came with your Canute. These versions will not contradict each other, but there may be more in-depth information or clarifications in the online version.**
 
-**This copy is revision no.: 2021-10-06**
+**This copy is revision no.: 2023-06-06**
 
-(For the normal version with Braille dot pattern guides: [[Canute 360 User Manual]].)
+(For screen-reader users see the version without Braille dot pattern guides: [[Canute 360 User Manual Dotless]].)
 
 Introduction
 ------------
@@ -42,15 +42,15 @@ Please note that most Braille examples in this manual are represented in grade o
 Physical description
 --------------------
 
-Your Canute 360 should be placed flat on the table in front of you. The three large control buttons on the front panel of the unit (labelled "BACK"; "MENU" and "FORWARD" should be facing towards you. 
+Your Canute 360 should be placed flat on the table in front of you. The three large control buttons on the front panel of the unit (labelled "BACK" should be facing towards you. 
 
 Your Canute 360 has a nine-line, 360 cell Braille display on its top surface. 
 
-At the top left-hand corner of the top surface, you will find a circular button, labelled "H". Directly beneath this button, you will find nine triangular buttons, labelled "1" through "9", and one square button labelled "0". At the top right-hand corner of the top surface, you will find a "BBT  CANUTE 360" label. 
+At the top left-hand corner of the top surface, you will find a circular button, labelled "H" label. 
 
-In the centre of the top surface, beneath the final line of the Braille display you will find "BACK"; "MENU" and "FORWARD" labels. On the front surface of Canute 360, you will find the back, menu and forward navigation buttons. 
+In the centre of the top surface, beneath the final line of the Braille display you will find "BACK" labels. On the front surface of Canute 360, you will find the back, menu and forward navigation buttons. 
 
-On the left side panel, you will find several peripheral ports. From the front, you will find an HDMI port and a 3.5mm audio-out jack, which are not currently supported. The SD card slot is at the bottom of the left side panel, in the centre. Towards the rear of the left side panel, you will find two standard USB ports and a USB-B port. The USB-B port is not currently supported. 
+On the left side panel, you will find several peripheral ports. From the front, you will find an HDMI port and a 3.5mm audio-out jack (the audio jack is not currently supported). The SD card slot is at the bottom of the left side panel, in the centre. Towards the rear of the left side panel, you will find two standard USB ports and a USB-B port.
 
 At the right-hand side of the rear panel, you will find the power on/off button, which is proud of the surface. Immediately to the left of the power on/off button is the power socket. 
 
@@ -78,7 +78,7 @@ Navigation controls
 -------------------
 
 On the front edge of Canute 360 are three large control buttons. These are
-labelled "BACK"; "MENU", and "FOWARD" in Braille on the top of the
+labelled "BACK" in Braille on the top of the
 reading surface.
 
 Directly to the left of each line of Braille is a triangular line select
@@ -266,7 +266,7 @@ bookmark previously placed within a file, first navigate to the in-book menu by 
 menu button on the front panel of Canute 360.
 
 To insert a bookmark, press the line select button immediately to the
-left of "INSERT BOOKMARK AT CURRENT PAGE".
+left of "INSERT BOOKMARK AT CURRENT PAGE"
 
 A bookmark will be inserted at the current page. NB there is currently no feedback when a bookmark is inserted, this will be fixed in a later software release. 
 
@@ -277,7 +277,7 @@ A list of bookmarks in a file will display on the reading surface. Use
 the triangular line select buttons to select a bookmark. Canute 360 will
 then display the selected page in the book.
 
-From the bookmark menu, it is also possible to select "START OF BOOK" or
+From the bookmark menu, it is also possible to select "START OF BOOK"   or
 "END OF BOOK" to navigate to the beginning or end of a book using the
 line select button immediately to the left of these options.
 
@@ -293,12 +293,22 @@ Canute 360.
 To access the system menu, first access the main menu by pressing the
 large menu button in the centre of the front edge of Canute 360. Then,
 press the line select button immediately to the left of “VIEW SYSTEM
-MENU” to access the system menu. Press the line select button
+MENU”  to access the system menu. Press the line select button
 immediately to the left of “SELECT LANGUAGE AND CODE” to access the language
 selection menu. You can then select a language or Braille code using the
 triangular line select button immediately to the left of your chosen
 language or code. Press the forward button once to confirm your
 selection.
+
+Monitor output
+--------------
+
+You can view text displayed by Canute in both print and Braille using a standard computer monitor. Simply plug your monitor into the HDMI port towards the front of the left side panel. The print representation will display in a green font, and the Braille will display below in a white font. The print representation is in Braille ASCII (it doesn't back translate the text; it is meant for sighted Braille readers).
+
+Canute as a display
+-------------------
+
+Canute 360 can be used as a display when plugged into a PC with the USB-B port. Currently this is supported by BRLTTY and Duxberry DBT. Please see our section on the website about [using the Canute 360 with a PC](https://github.com/Bristol-Braille/canute-ui/wiki#using-canute-as-a-display-with-pcs).
 
 Shutdown
 --------
@@ -390,3 +400,13 @@ support@bristolbraille.co.uk.
 
 For more support information, please visit
 www.bristolbraille.co.uk/support
+
+
+Notes on versions and copyright
+-------------------------------
+
+The main manual is stored in the website. All copyright belongs to Bristol Braille Technology CIC.
+
+Canutes are sent out with print manuals which are updated less frequently but include images explaining use of the Canute. These images are copyright Techno-Vision Systems. 
+
+The "dotless manual" is generated from the main manual after being run through a simple regular expression to filter out the Unicode Braille characters in brackets: `sed 's///'`
