@@ -26,7 +26,7 @@ For example see [two manually created tactile graphical files in a ZIP file here
 
 When you are making tactile graphics like this for the Canute we suggest not doing conventional "dotty graphics" as the Canute has a wide line spacing (a bit like interline Braille). Instead it is better to use Braille letters to convey meaning in physical space, so for example below I am creating a room which tells we where walls are with all six dots ("=" in BRF code), windows with "w", a table with "t", doors with "d".
 
-``
+```
 ===www==
 
 =  ttt =
