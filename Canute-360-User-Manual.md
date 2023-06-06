@@ -305,6 +305,11 @@ Monitor output
 
 You can view text displayed by Canute in both print and Braille using a standard computer monitor. Simply plug your monitor into the HDMI port towards the front of the left side panel. The print representation will display in a green font, and the Braille will display below in a white font. The print representation is in Braille ASCII (it doesn't back translate the text; it is meant for sighted Braille readers).
 
+Canute as a display
+-------------------
+
+Canute 360 can be used as a display when plugged into a PC with the USB-B port. Currently this is supported by BRLTTY and Duxberry DBT. Please see our section on the website about [using the Canute 360 with a PC](https://github.com/Bristol-Braille/canute-ui/wiki#using-canute-as-a-display-with-pcs).
+
 Shutdown
 --------
 
