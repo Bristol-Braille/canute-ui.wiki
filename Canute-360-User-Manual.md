@@ -400,3 +400,13 @@ support@bristolbraille.co.uk.
 
 For more support information, please visit
 www.bristolbraille.co.uk/support
+
+
+Notes on versions and copyright
+-------------------------------
+
+The main manual is stored in the website. All copyright belongs to Bristol Braille Technology CIC.
+
+Canutes are sent out with print manuals which are updated less frequently but include images explaining use of the Canute. These images are copyright Techno-Vision Systems. 
+
+The "dotless manual" is generated from the main manual after being run through a simple regular expression to filter out the Unicode Braille characters in brackets: `sed 's/ (`.*`)//'`
