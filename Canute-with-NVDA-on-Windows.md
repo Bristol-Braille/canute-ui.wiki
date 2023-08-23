@@ -1,0 +1,3 @@
+Canute support for NVDA is provided by BRLTTY. Please see [the instructions on the NVDA website](https://www.nvaccess.org/files/nvda/documentation/userGuide.html#BRLTTY).
+
+Please note that although BRLTTY supports multiple lines of Braille output, to date (2023-08-23) NVDA does not know that it can send multiple lines of Braille output. Therefore when using the Canute with NVDA it will only show one line.
