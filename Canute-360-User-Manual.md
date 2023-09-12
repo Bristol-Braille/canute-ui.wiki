@@ -563,9 +563,6 @@ additional possibilities beyond simply reading books.
 -   Languages: displaying different languages in the same document is
     both possible and practical.
 
-![](media/image2.jpeg){width="6.889583333333333in"
-height="4.0784722222222225in"}
-
 Notes on versions and copyright
 ===============================
 
