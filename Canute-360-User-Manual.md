@@ -1,4 +1,4 @@
-**N.B. The online version of the manual at [https://bristolbraille.org/support-Home.htm](https://bristolbraille.org/support-Home.htm) is updated periodically and may be newer than the print or BRF copy that came with your Canute. These versions will not contradict each other, but there may be more in-depth information or clarifications in the online version. [Down load the latest printable manual here.](https://bristolbraille.org/shared/2023-09-12%20Canute%20360%20User%20Manual%20v05.docx)**
+**N.B. The online version of the manual at [https://bristolbraille.org/support-Home.htm](https://bristolbraille.org/support-Home.htm) is updated periodically and may be newer than the print or BRF copy that came with your Canute. These versions will not contradict each other, but there may be more in-depth information or clarifications in the online version. [Download the latest printable manual here.](https://bristolbraille.org/shared/2023-09-12%20Canute%20360%20User%20Manual%20v05.docx)**
 
 Thank you for purchasing Canute 360 from Bristol Braille Technology, the
 world\'s first multi-line Braille e-reader.
