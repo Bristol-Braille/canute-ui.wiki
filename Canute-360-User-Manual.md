@@ -146,10 +146,9 @@ a licence from Duxbury systems. You can find more information at
 [https://www.duxburysystems.com](https://www.duxburysystems.com/).
 
 You can also use a number of free software packages to translate print
-documents into BRF format. BrailleBlaster™ from the American Printing
-House for the blind is a free program for preparing documents to be read
-on Canute 360. Braille Blaster is available for Windows, Mac and Linux
-users. You should ensure that Braille output is set to produce a
+documents into BRF format. BrailleBlaster™ is a free program suitable for 
+preparing documents to be read on Canute 360, available for Windows, Mac 
+and Linux users. You should ensure that Braille output is set to produce a
 document with nine lines per page, with a line length of 40 characters.
 You can find more information, and download Braille Blaster from
 [https://www.brailleblaster.org](https://www.brailleblaster.org/).
