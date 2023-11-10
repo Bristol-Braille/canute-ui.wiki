@@ -23,7 +23,7 @@ Now That's What I Call Braille, by the Braillists Foundation
 
 [https://www.braillists.org/media/](https://www.braillists.org/media/)
 
-An impressive 6GiB of files from the Braillists Foundation, which Bristol Braille sponsored the production of. This is all masterclasses, podcasts and lessons about Braille and other tactile technologies. Every recording is available as a BRF, a Word file and an MP3. If you put this MP3 into the Canute 360 it will read the BRFs, if you put it in your music player then it will play the MP3s.
+An impressive 6GiB of files from the Braillists Foundation, which Bristol Braille sponsored the production of. This is all masterclasses, podcasts and lessons about Braille and other tactile technologies. Every recording is available as a BRF, a Word file and an MP3. If you put this SD card into the Canute 360 it will read the BRFs, if you put the SD card in your music player then it will play the MP3s.
 
 The RNIB Library Card
 ---------------------
