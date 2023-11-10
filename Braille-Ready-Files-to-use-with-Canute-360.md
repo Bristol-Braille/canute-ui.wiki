@@ -14,3 +14,20 @@ Contains the following example files:
 * Union Jack for Canute
 
 To use download the zip to your desktop, unzip it, copy the five '.brf' files to an SD card, safely eject the SD card. Now physically remove the card and insert it into your Canute 360.
+
+Recommended book libraries
+==========================
+
+Now That's What I Call Braille, by the Braillists Foundation
+------------------------------------------------------------
+
+[https://www.braillists.org/media/](https://www.braillists.org/media/)
+
+An impressive 6GiB of files from the Braillists Foundation, which Bristol Braille sponsored the production of. This is all masterclasses, podcasts and lessons about Braille and other tactile technologies. Every recording is available as a BRF, a Word file and an MP3. If you put this MP3 into the Canute 360 it will read the BRFs, if you put it in your music player then it will play the MP3s.
+
+The RNIB Library Card
+---------------------
+
+Contact the RNIB for thousands of fiction and non-fiction books, free to all RNIB library members and available for a reasonable sum to non-RNIB Library members.
+
+
