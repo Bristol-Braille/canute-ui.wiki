@@ -32,7 +32,7 @@ After you have applied this upgrade your Canute will be on version 2.1.0.
 Download link
 -------------
 
-Download [canute-os-upgrade-2.1.0.zip](https://d1ezuzizcvbex1.cloudfront.net/upgrade/2.1.0/canute-os-upgrade-2.1.0.zip)
+Download canute-os-upgrade-2.1.0.zip from the [Download Canute OS](http://bristolbraille.org/fw) page.
 
 List of files to extract from the zip:
 * 'README.txt'
@@ -69,3 +69,8 @@ Remove the SD card or USB stick and turn the Canute back on again. It will take 
 Once it is done please put the medium back in your PC and copy the new log file (called 'sysupgrade.log') to your desktop for safe keeping. It may be useful if there is a problem with your Canute later.
 
 Now you can delete all files from the medium, and the originally downloaded zip file.
+
+
+***
+
+If this upgrade doesn't work as expected please follow the alternative 'version 1.3.19' link on [bristolbraille.org/fw](http://bristolbraille.org/fw) which will roll you back to v1.3.19, following the same steps as above.
