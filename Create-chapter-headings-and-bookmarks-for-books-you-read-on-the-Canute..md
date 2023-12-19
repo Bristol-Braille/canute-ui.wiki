@@ -11,7 +11,7 @@ current_page = 1
 bookmarks = []
 ```
 
-What can you use this for? Firstly, for skipping over preambles by setting the current page. For example if you know the book starts with a long copyright notice or transcribers note which must stay in but is distracting to readers then you find which page* that is on and change the page number appropriately.
+What can you use this for? Firstly, for skipping over preambles by setting the current page. For example if you know the book starts with a long copyright notice or transcribers note which must stay in but is distracting to readers then you find which page^[1] that is on and change the page number appropriately.
 
 Secondly, you can use add in bookmarks if, for example, you want to share a particular point you want a class to start reading from on day one, day 2 etc, if everyone is reading from their own Canute, or as reference points on a document you are sharing with a colleague whom you want to review at point A, point B, and so on.
 
@@ -24,4 +24,4 @@ bookmarks = [4,60,89,130]
 
 
 ____
-* [[How do I compare Canute page numbers with BRF page numbers?]]
+^[1] [[How do I compare Canute page numbers with BRF page numbers?]]
