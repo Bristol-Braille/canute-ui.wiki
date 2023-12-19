@@ -23,7 +23,7 @@ Please email any questions not answered below to support@bristolbraille.org (for
 
 ## Tips and tools for using with Canute 360 
 
-* [Create chapter headings and bookmarks for books you read on the Canute.]
+* [[Create chapter headings and bookmarks for books you read on the Canute.]]
 
 * Do you only have EuroBraille encoded BRFs? Follow instructions for getting Canute compatible files: [[EuroBraille and Canute]]
 
