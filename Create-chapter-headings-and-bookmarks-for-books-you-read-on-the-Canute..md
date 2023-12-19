@@ -24,4 +24,4 @@ bookmarks = [4,60,89,130]
 
 
 ____
-[^1] [[How do I compare Canute page numbers with BRF page numbers?]]
+[^1]: [[How do I compare Canute page numbers with BRF page numbers?]]
