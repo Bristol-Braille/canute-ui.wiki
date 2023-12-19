@@ -21,7 +21,9 @@ Please email any questions not answered below to support@bristolbraille.org (for
 * Problems with your Canute 360? Try [[diagnosing your Canute 360]]
 
 
-## Online tools for using with Canute 360 
+## Tips and tools for using with Canute 360 
+
+* [Create chapter headings and bookmarks for books you read on the Canute.]
 
 * Do you only have EuroBraille encoded BRFs? Follow instructions for getting Canute compatible files: [[EuroBraille and Canute]]
 
