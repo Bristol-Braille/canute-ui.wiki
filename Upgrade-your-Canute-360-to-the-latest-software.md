@@ -6,7 +6,8 @@ Notes: READ BEFORE UPGRADING!
 
 You will need a blank SD card or USB stick, a desktop or laptop PC, and your Canute on stand-by.
 
-Please only apply this upgrade to a Canute that is already running at version 1.3.19 or higher. You can find the current version by going into the 'system menu' in the Canute.
+Please only apply this upgrade to a Canute that is already running at version 1.3.19 or higher. You can find the current version you are running by going into the 'system menu' in the Canute. Are you running a version older than 1.3.19? You can find the v1.3.19 upgrade here: [https://bristolbraille.org/upgrades/20200204_canute_360_upgrade.zip](https://bristolbraille.org/upgrades/20200204_canute_360_upgrade.zip).
+Are you running a version older than 1.3.14? Contact us and we will supply you with the correct upgrade.
 
 Please apply this upgrade to one machine first (to test whether it works) before rolling it out to any others.
 
@@ -33,7 +34,7 @@ After you have applied this upgrade your Canute will be on version 2.1.1.
 Download link
 -------------
 
-Download [canute-os-upgrade-2.1.1.zip](https://d1ezuzizcvbex1.cloudfront.net/upgrade/2.1.1/canute-os-upgrade-2.1.1.zip)
+Download canute-os-upgrade-2.1.1.zip from the [Download Canute OS](http://bristolbraille.org/fw) page.
 
 List of files to extract from the zip:
 * 'README.txt'
