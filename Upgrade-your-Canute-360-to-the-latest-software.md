@@ -1,4 +1,4 @@
-2023-12-20 Canute 360 upgrade to v2.1.1
+2024-01-31 Canute 360 upgrade to v2.1.3
 =======================================
 
 Notes: READ BEFORE UPGRADING!
@@ -27,19 +27,21 @@ This upgrade:
    * will shutdown when USB B connection is unplugged, if successfully used in display mode
    * includes general updates to the underlying operating system and code frameworks
    * fixes capitalisation of LIBRARY menu title
+   * defaults to using 5mm motor firmware
+   * fixes issue that makes SD card slot unavailable if upgrade run from USB media
 
-After you have applied this upgrade your Canute will be on version 2.1.1.
+After you have applied this upgrade your Canute will be on version 2.1.3.
 
 
 Download link
 -------------
 
-Download canute-os-upgrade-2.1.1.zip from the [Download Canute OS](http://bristolbraille.org/fw) page.
+Download [canute-os-upgrade-2.1.3.zip](https://d1ezuzizcvbex1.cloudfront.net/upgrade/2.1.3/canute-os-upgrade-2.1.3.zip)
 
 List of files to extract from the zip:
 * 'README.txt'
-* 'boot-v2.1.1.tar.xz'
-* 'system-v2.1.1.squashfs'
+* 'boot-v2.1.3.tar.xz'
+* 'system-v2.1.3.squashfs'
 * 'sysupgrade.sh'
 
 If you are unsure how to extract files from a zip please see these instructions: https://www.wikihow.tech/Extract-Zip-Files
@@ -50,7 +52,7 @@ Instructions
 
 Download the zip file above to your local PC.
 
-Extract all four files from the zip, titled 'README.txt', 'boot-v2.1.1.tar.xz', 'system-v2.1.1.squashfs' and 'sysupgrade.sh' (total of ~680MB).
+Extract all four files from the zip, titled 'README.txt', 'boot-v2.1.3.tar.xz', 'system-v2.1.3.squashfs' and 'sysupgrade.sh' (total of ~680MB).
 
 Copy all these files onto an empty FAT32 formatted USB stick or SD card ("the medium"), not FAT16, exFAT or any other format. If in doubt use a small-volume USB stick as these are most likely to be formatted as FAT32. If using an SD card you then you can use SD or SDHC, but not SDXC or SDUC. 
 
@@ -72,8 +74,8 @@ Once it is done please put the medium back in your PC and copy the new log file 
 
 Now you can delete the following files from the medium:
 * 'README.txt'
-* 'boot-v2.1.1.tar.xz'
-* 'system-v2.1.1.squashfs'
+* 'boot-v2.1.3.tar.xz'
+* 'system-v2.1.3.squashfs'
 * 'sysupgrade.sh'
 ____
 
