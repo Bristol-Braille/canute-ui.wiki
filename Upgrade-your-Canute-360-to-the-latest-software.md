@@ -36,7 +36,7 @@ After you have applied this upgrade your Canute will be on version 2.1.3.
 Download link
 -------------
 
-Download [canute-os-upgrade-2.1.3.zip](https://d1ezuzizcvbex1.cloudfront.net/upgrade/2.1.3/canute-os-upgrade-2.1.3.zip)
+Download canute-os-upgrade-2.1.3.zip from the [Download Canute OS](http://bristolbraille.org/fw) page.
 
 List of files to extract from the zip:
 * 'README.txt'
