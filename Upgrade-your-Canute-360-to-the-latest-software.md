@@ -1,4 +1,4 @@
-2024-01-31 Canute 360 upgrade to v2.1.3
+2024-05-28 Canute 360 upgrade to v2.3.0
 =======================================
 
 Notes: READ BEFORE UPGRADING!
@@ -19,6 +19,18 @@ Description of changes
 
 This upgrade:
 
+   * provides German language options
+   * adds a 'change BRF encoding' option to the System Menu allowing use of Eurobraille (as well as Braille ASCII)
+   * changes the behaviour of the rear power off button to take you to the system menu which has a shutdown option
+   * adds an "install upgrade" option to the system menu rather than running an installation automatically
+   * includes general updates to the underlying operating system
+   * has slight graphical changes to the HDMI output to align alphanumeric font with braille characters
+   * makes holding forward/back more predictable for short durations
+
+After you have applied this upgrade your Canute will be on version 2.3.0.
+
+It also includes the following changes from previous version 2.1 upgrades:
+
    * supports SD cards or USB sticks with a large number of braille files (over 6,000)
    * shows directory folders containing braille content in a new library tree view
    * will remember the current book when just using a USB stick (previously an SD card was needed)
@@ -30,18 +42,16 @@ This upgrade:
    * defaults to using 5mm motor firmware
    * fixes issue that makes SD card slot unavailable if upgrade run from USB media
 
-After you have applied this upgrade your Canute will be on version 2.1.3.
-
 
 Download link
 -------------
 
-Download canute-os-upgrade-2.1.3.zip from the [Download Canute OS](http://bristolbraille.org/fw) page.
+Download [canute-os-upgrade-2.3.0.zip](https://d1ezuzizcvbex1.cloudfront.net/upgrade/2.3.0/canute-os-upgrade-2.3.0.zip)
 
 List of files to extract from the zip:
 * 'README.txt'
-* 'boot-v2.1.3.tar.xz'
-* 'system-v2.1.3.squashfs'
+* 'boot-v2.3.0.tar.xz'
+* 'system-v2.3.0.squashfs'
 * 'sysupgrade.sh'
 
 If you are unsure how to extract files from a zip please see these instructions: https://www.wikihow.tech/Extract-Zip-Files
@@ -52,7 +62,7 @@ Instructions
 
 Download the zip file above to your local PC.
 
-Extract all four files from the zip, titled 'README.txt', 'boot-v2.1.3.tar.xz', 'system-v2.1.3.squashfs' and 'sysupgrade.sh' (total of ~680MB).
+Extract all four files from the zip, titled 'README.txt', 'boot-v2.3.0.tar.xz', 'system-v2.3.0.squashfs' and 'sysupgrade.sh' (total of ~680MB).
 
 Copy all these files onto an empty FAT32 formatted USB stick or SD card ("the medium"), not FAT16, exFAT or any other format. If in doubt use a small-volume USB stick as these are most likely to be formatted as FAT32. If using an SD card you then you can use SD or SDHC, but not SDXC or SDUC. 
 
@@ -66,16 +76,16 @@ It should take around twenty minutes, but if it takes longer let it run to at le
 
 The Canute will display messages informing you of upgrade progress. If you do not get an initial message on the top line of the display within a few minutes the upgrade is not running.
 
-Once it is done you will be instructed by a message on the display to remove the medium. The Canute will then turn off, hiding the first row.
+Once it is done you will be instructed by a message that the install is complete and the Canute will then turn off.
 
-Remove the SD card or USB stick and turn the Canute back on again. It will take a further three minutes to start up the first time after an upgrade, after which it can be used as normal.
+Turn the Canute back on again. It will take a further three minutes to start up the first time after an upgrade, after which it can be used as normal.
 
 Once it is done please put the medium back in your PC and copy the new log file (called 'sysupgrade.log') to your desktop for safe keeping. It may be useful if there is a problem with your Canute later.
 
 Now you can delete the following files from the medium:
 * 'README.txt'
-* 'boot-v2.1.3.tar.xz'
-* 'system-v2.1.3.squashfs'
+* 'boot-v2.3.0.tar.xz'
+* 'system-v2.3.0.squashfs'
 * 'sysupgrade.sh'
 ____
 
