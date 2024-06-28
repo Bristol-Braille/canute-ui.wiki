@@ -20,7 +20,7 @@ Please email any questions not answered below to support@bristolbraille.org (for
 
 * Problems with your Canute 360? Try [[diagnosing your Canute 360]]
 
-* Do you need to [return or refund your Canute?](https://bristolbraille.org/returns/)
+* Read our [returns and refunds policy](https://bristolbraille.org/returns/)
 
 ## Tips and tools for using with Canute 360 
 
