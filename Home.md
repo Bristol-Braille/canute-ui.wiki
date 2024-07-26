@@ -36,7 +36,9 @@ Can I upgrade my Canute 360 to if it is docked in the Canute Console?
 
 ## Canute Console instructions
 
-Please refer to the manual included with you Canute Console. 
+Canute Console instructions are available in English, German, Dutch and Brazilian Portuguese. Please refer to the manual included with you Canute Console or see the latest versions for each language online as [Word format manuals](https://gitlab.com/Bristol-Braille/console-learn/-/tree/main/word-files?ref_type=heads). 
+
+Please note that non-English and Word file versions may be a version behind the original English plain text edition. You can read the latest source [English language manual as a plain text file](https://gitlab.com/Bristol-Braille/console-learn/-/blob/main/en-canute-console-manual.md?ref_type=heads)
 
 ## Distribution and returns
 
