@@ -62,12 +62,6 @@ Canute can be used as a display connected to your PC. However most screen-reader
 
 * Using [[Canute with Duxbury DBT on Windows 10]]
 
-## Using the Canute Console
-
-This section is under active development and is not considered complete. Use at your own risk or after consulting the BBT team.
-
- * [[Adding the Console to a WiFi network]]
-
 ## Developing for Canute
 
 ### Non-intrusive
