@@ -1,6 +1,13 @@
-## Canute 360 Customer Support
+## Canute 360 and Canute Console Customer Support
 
 Please email any questions not answered below to support@bristolbraille.org (for support using your Canute 360) or enquiries@bristolbraille.org (for anything else).
+
+## Canute Console instructions
+
+Canute Console instructions are available in English, German, Dutch and Brazilian Portuguese. Please refer to the manual included with you Canute Console or see the latest versions for each language online as [Word format manuals](https://gitlab.com/Bristol-Braille/console-learn/-/tree/main/word-files?ref_type=heads). 
+
+Please note that non-English and Word file versions may be a version behind the original English plain text edition. You can read the latest source [English language manual as a plain text file](https://gitlab.com/Bristol-Braille/console-learn/-/blob/main/en-canute-console-manual.md?ref_type=heads)
+
 
 ## Using your Canute 360
 
@@ -33,12 +40,6 @@ Can I upgrade my Canute 360 to if it is docked in the Canute Console?
 <!--* [Canute Word Search Maker from AT Guys](http://www.atguys.com/canutetools/wordfind.htm)-->
 
 * [Use RoboBraille's free online transcription service with its Canute setting](https://robobraille.org/)
-
-## Canute Console instructions
-
-Canute Console instructions are available in English, German, Dutch and Brazilian Portuguese. Please refer to the manual included with you Canute Console or see the latest versions for each language online as [Word format manuals](https://gitlab.com/Bristol-Braille/console-learn/-/tree/main/word-files?ref_type=heads). 
-
-Please note that non-English and Word file versions may be a version behind the original English plain text edition. You can read the latest source [English language manual as a plain text file](https://gitlab.com/Bristol-Braille/console-learn/-/blob/main/en-canute-console-manual.md?ref_type=heads)
 
 ## Distribution and returns
 
