@@ -9,10 +9,12 @@ Please email any questions not answered below to support@bristolbraille.org (for
 * Read the [[English Quick start guide]]
 
 * Download [[Braille Ready Files to use with Canute 360]] onto an SD card
-
+Can I upgrade my Canute 360 to if it is docked in the Canute Console?
 * [[Problems with your SD card]]?
 
 * [[Upgrade your Canute 360 to the latest software]]
+
+* [[Can I upgrade my Canute 360 to if it is docked in the Canute Console?]]
 
 * View the [[Canute 360 Frequently Asked Questions]]
 
@@ -32,6 +34,9 @@ Please email any questions not answered below to support@bristolbraille.org (for
 
 * [Use RoboBraille's free online transcription service with its Canute setting](https://robobraille.org/)
 
+## Canute Console instructions
+
+Please refer to the manual included with you Canute Console. 
 
 ## Distribution and returns
 
