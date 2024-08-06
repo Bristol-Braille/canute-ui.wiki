@@ -50,7 +50,7 @@ It also includes the following changes from previous version 2 upgrades:
 Download link
 -------------
 
-Download [canute-os-upgrade-2.4.0.zip](https://d1ezuzizcvbex1.cloudfront.net/upgrade/2.4.0/canute-os-upgrade-2.4.0.zip)
+Download canute-os-upgrade-2.4.0.zip from the [Download Canute OS](http://bristolbraille.org/fw) page.
 
 List of files to extract from the zip:
 * 'README.txt'
