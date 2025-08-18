@@ -8,7 +8,7 @@ Canute 360 will act as a Braille display reflecting the Braille output window of
 3. Turn on your Canute 360 and your PC.
 4. Make sure you are not running BRLTTY, or if you are it is not configured to drive the Canute, as this will otherwise take control of the Canute display. The following steps should work whilst running JAWS or NDVA (which do not currently have drivers for the Canute display).
 5. Once Canute 360 has completed its start-up routine use a USB-B to USB-A cable (AKA a printer cable) to connect the Canute to the PC. The male USB-B connector goes in the Canute, the male USB-A goes in the PC. 
-6. Open DBT, open a document of you want to or work with a blank document.
+6. Open DBT, open a document you want to on or stay with a blank document.
 7. Go to Braille view in DBT. After refreshing the Canute will reflect the Braille output.
 8. Now you can type using six-key entry and the Canute display will upgrade in real-time.
 9. The cursor position is not reflected on the display but DBT will shift what lines are shown on the device to keep the line with the cursor on the Canute display whenever the document text is changed. 
