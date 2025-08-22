@@ -29,6 +29,8 @@ Can I upgrade my Canute 360 to if it is docked in the Canute Console?
 
 * Problems with your Canute 360? Try [[diagnosing your Canute 360]]
 
+* [[Maintaining your Canute 360 at home]]
+
 * Read our [returns and refunds policy](https://bristolbraille.org/returns/)
 
 ## Tips and tools for using with Canute 360 
