@@ -65,7 +65,7 @@ Canute can be used as a display connected to your PC. However most screen-reader
 
 * Using [[Canute with NVDA on Windows]]
 
-* Using [[Canute with Duxbury DBT on Windows 10/11]]
+* Using [[Canute with Duxbury DBT on Windows 10-11]]
 
 ## Developing for Canute
 
