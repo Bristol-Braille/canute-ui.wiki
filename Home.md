@@ -6,7 +6,7 @@ Please email any questions not answered below to support@bristolbraille.org (for
 
 Canute Console instructions are available in English, German, Dutch and Brazilian Portuguese. Please refer to the manual included with you Canute Console or see the latest versions for each language online as [Word format manuals](https://gitlab.com/Bristol-Braille/console-learn/-/tree/main/manuals-word-files?ref_type=heads). 
 
-Please note that non-English and Word file versions may be a version behind the original English plain text edition. You can read the latest source [English language manual as a plain text file](https://gitlab.com/Bristol-Braille/console-learn/-/blob/main/manuals-sources/en-canute-console-manual.md?ref_type=heads)
+Please note that non-English and Word file versions may be a version behind the original English plain text edition. You can read the latest source [English language manual as a plain text file](https://gitlab.com/Bristol-Braille/console-learn/-/raw/main/manuals-sources/en-canute-console-manual.md?ref_type=heads)
 
 
 ## Using your Canute 360
