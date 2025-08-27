@@ -1,5 +1,3 @@
-# Problems with your SD card
-
 Here is a check-list to follow if you are having problems reading one or more files on your SD card:
 
 1. Is your SD inserted the right way up? SD cards go in to the Canute upside down, meaning the connectors face upwards and towards the Canute as you put it in. If it is in correctly you will feel the resistance of a spring, followed by a click.
