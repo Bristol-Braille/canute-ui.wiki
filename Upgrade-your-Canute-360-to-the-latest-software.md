@@ -64,3 +64,13 @@ Are you running a version older than 1.3.14? Contact us and we will supply you w
 
 If the latest upgrade doesn't work as expected please follow the alternative 'version 1.3.19' link on [bristolbraille.org/fw](http://bristolbraille.org/fw) which will roll you back to v1.3.19.
 
+# Can I upgrade my Canute 360 if it is docked in the Canute Console?
+
+Yes!
+
+If you have a Canute Console then the latest Canute firmware also works on the Canute display that is included with your Console. Once installed it will improve the performance of the Braille display both in stand alone mode and when used within the Canute Console.
+
+However the Canute 360 firmware cannot be installed directly from the Canute Console.
+
+To install the firmware on the Canute 360 first disconnect it from the Canute Console and lay it on a desk on its own. Then follow the instructions to upgrade your Canute 360 to the latest software. Once installed you can turn it off, re-attach it to the Canute Console and it will continue to operate as normally.
+
