@@ -17,7 +17,8 @@ Please note that non-English and Word file versions may be a version behind the 
 
 * Download [[Braille Ready Files to use with Canute 360]] onto an SD card
 Can I upgrade my Canute 360 to if it is docked in the Canute Console?
-* [[Problems with your SD card]]?# Problems with your SD card
+
+* [[Problems with your SD card]]?
 
 * [[Upgrade your Canute 360 to the latest software]]
 
