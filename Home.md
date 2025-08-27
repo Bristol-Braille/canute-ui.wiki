@@ -30,8 +30,6 @@ Can I upgrade my Canute 360 to if it is docked in the Canute Console?
 
 * [[Maintaining your Canute 360 at home]]
 
-* Read our [returns and refunds policy](https://bristolbraille.org/returns/)
-
 ## Tips and tools for using with Canute 360 
 
 * [[Create chapter headings and bookmarks for books you read on the Canute.]]
@@ -47,6 +45,8 @@ Can I upgrade my Canute 360 to if it is docked in the Canute Console?
 * View the [Canute 360 Warranty](http://www.bristolbraille.org/warranty/2020-01-16_warranty_bristol_braille_cic_policy.doc)
 
 * Contact details for [Canute 360 distributors](http://bristolbraille.org/shop.htm)
+
+* Read our [returns and refunds policy](https://bristolbraille.org/returns/)
 
 ## Using Canute as a display with PCs 
 
