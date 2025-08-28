@@ -29,6 +29,6 @@ You don't need to have the Canute plugged in.
 
 You import the PDF, Word file or other document into DBT, convert it to Braille following conventional Duxbury instructions (there is nothing specific to the Canute needed), choosing whichever system and grade of Braille you want. 
 
-Then you export it as a BRF, making sure to use the default NABCC (US Braille ASCII) character encoding. These BRFs will need to be manually copied to a USB stick or SD card for them to be viewed on the Canute with the Canute used in standalone mode (not plugged in to a PC).
+Then you export it as a BRF, making sure to use the default NABCC (US Braille ASCII) character encoding, or EuroBraille, selecting whichever you are otherwise using for your existing book library (because the Canute system settings for character encoding applies to the whole library rather than per book). These BRFs will need to be manually copied to a USB stick or SD card for them to be viewed on the Canute with the Canute used in standalone mode (not plugged in to a PC).
 
 There is *also* a listing of Canute in the DBT embosser menu. This is for convenience in setting DBT up to create .brf files specifically formatted for the Canute 360 to use. This will create 9 line BRF files which are especially nice for reading on the Canute. 
