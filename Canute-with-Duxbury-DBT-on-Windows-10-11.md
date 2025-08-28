@@ -1,3 +1,5 @@
+## How to use Canute as a Braille display for DBT's Braille view
+
 Plug it in!
 
 OK there is slightly more to it than that, but not much.
@@ -15,11 +17,11 @@ Canute 360 will act as a Braille display reflecting the Braille output window of
 10. Moving the document cursor will do the same thing. 
 11. Using Back or Forward on the Canute display will change what is showing on the Canute and the on screen display will scroll to match.
 
-# Troubleshooting
+### Troubleshooting
 
 The most likely reason for the Canute not to respond to DBT once plugged is a lack of the correct USB-to-serial driver. Go to `device manager` and look for ports. The Canute should show up as a COM port (for example `COM7`). However if there is an unidentified USB device that may well be the Canute. you can try updating the drivers for that port. Windows should be able to automatically find the correct USB-to-serial drivers. The Canute uses an FTDI chip to simulate RS-232 over USB.
 
-# Other notes:
+## How to use DBT to generate files to read independently on the Canute
 
 Using Duxbury to create BRFs for the Canute is equally simple. Note that this is entirely separate process from the above and it doesn't related to using the Canute as a display for DBT. 
 
