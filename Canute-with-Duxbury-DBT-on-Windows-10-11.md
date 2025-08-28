@@ -10,7 +10,7 @@ Canute 360 will act as a Braille display reflecting the Braille output window of
 5. Once Canute 360 has completed its start-up routine use a USB-B to USB-A cable (AKA a printer cable) to connect the Canute to the PC. The male USB-B connector goes in the Canute, the male USB-A goes in the PC. 
 6. Open DBT, open a document you want to on or stay with a blank document.
 7. Go to Braille view in DBT. After refreshing the Canute will reflect the Braille output.
-8. Now you can type using six-key entry and the Canute display will upgrade in real-time.
+8. Now you can type using six-key entry and the Canute display will upgrade in real-time. If a Braille document has focus, and you are typing in six key entry, and as long as 'Codes' is unchecked in the 'View' menu, then the Canute will live output as you type.
 9. The cursor position is not reflected on the display but DBT will shift what lines are shown on the device to keep the line with the cursor on the Canute display whenever the document text is changed. 
 10. Moving the document cursor will do the same thing. 
 11. Using Back or Forward on the Canute display will change what is showing on the Canute and the on screen display will scroll to match.
