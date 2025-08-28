@@ -3,7 +3,7 @@ Plug it in!
 OK there is slightly more to it than that, but not much.
 
 Canute 360 will act as a Braille display reflecting the Braille output window of DBT. To achieve this follow these steps:
-1. We recommend you make sure your Canute is up to date on the latest firmware, but these instructions will nonetheless work on every version since 1.3.9.
+1. We recommend you make sure your Canute is up to date on the latest firmware, but these instructions will nonetheless work on every version since 1.3.19.
 2. This should work on Duxbury DBT version 12 and above. Upgrade your copy of DBT if necessary.
 3. Turn on your Canute 360 and your PC.
 4. Make sure you are not running BRLTTY, or if you are it is not configured to drive the Canute, as this will otherwise take control of the Canute display. The following steps should work whilst running JAWS or NDVA (which do not currently have drivers for the Canute display).
