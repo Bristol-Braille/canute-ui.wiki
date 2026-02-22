@@ -499,11 +499,19 @@ into your Canute 360 may damage the internal mechanism.
 Overheating
 -----------
 
-The Canute has internal thermal management. If it goes above a certain
-temperature, judged sub-optimal for the mechanism (approximately the
+The Canute has internal thermal management which determines start up time and cooling off times.
+
+The main PCB is measuring temperature in approximations of degrees based off of voltage drops across the base of the PCB. This is a proxy for the temperature of the stepper motors. There are assumptions about how heat dissipates through the PCB which estimate motor heat. 
+
+As a rule of thumb your machine should start up in about one minute if it has just been turned off and turned back on again. If, however, you're starting it for the first time that day --- especially in a cold room --- then it will take close to five minutes.
+
+If the display goes above a certain
+temperature during operation, judged sub-optimal for the mechanism (approximately the
 same as when the display is hot to the touch), it will pause all
 operation until the temperature falls. Simply allow it to cool down and
 it will restart, where it left off, of its own accord.
+
+If you feel the heat management in your unit is not operating as described above please contact us for a solution.
 
 Electrical input
 ----------------
