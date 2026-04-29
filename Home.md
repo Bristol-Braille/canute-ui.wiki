@@ -30,6 +30,8 @@ Can I upgrade my Canute 360 to if it is docked in the Canute Console?
 
 * [[Maintaining your Canute 360 at home]]
 
+* [[Side-loading other languages and Braille codes]]
+
 ## Tips and tools for using with Canute 360 
 
 * [[Create chapter headings and bookmarks for books you read on the Canute.]]
