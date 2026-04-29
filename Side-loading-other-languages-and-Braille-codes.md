@@ -6,7 +6,7 @@ Using an automated translation into Russian (using DeepL Pro and Liblouis):
  - As a result you should have the following in the root of your SD card: `canute_state.txt` (file) and `~/locale/` (directory). The latter contains a series of nested directories and three files, of which the `MO` file contains the final translations.
  - Once you put this into your Canute it will restart and be in Russian. 
 
-N.B. This only translates and transcribes the *menus* and the *help*. It doesn't change the books themselves, nor the encoding used (US-BRL-ASCII or EuroBraille, nor the book titles (which will be represented in US Computer Braille.
+N.B. This only translates and transcribes the *menus* and the *help*. It doesn't change the books themselves, nor the encoding used (US-BRL-ASCII or EuroBraille, nor the book titles (which will be represented in US Computer Braille).
 
 Please note that currently we do not support non-ascii file names for BRF files. Please get in contact if this presents an issue for you and we will prioritise it as a future development.
 
