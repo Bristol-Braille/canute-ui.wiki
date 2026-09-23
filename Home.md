@@ -1,13 +1,12 @@
-## Canute 360 and Canute Console Customer Support
+## Canute 360 Customer Support
 
 Please email any questions not answered below to support@bristolbraille.org (for support using your Canute 360) or enquiries@bristolbraille.org (for anything else).
 
-## Canute Console instructions
+Please note that the Canute Console and Canute Scientific support pages are currently being developed and published separately. They will be summarised here in due course. 
 
-Canute Console instructions are available in English, German, Dutch and Brazilian Portuguese. Please refer to the manual included with you Canute Console or see the latest versions for each language online as [Word format manuals](https://gitlab.com/Bristol-Braille/console-learn/-/tree/main/manuals-word-files?ref_type=heads). 
+For the Canute Scientific, please visit [https://gitlab.com/bristol-braille/canute-scientific-learn/](https://gitlab.com/bristol-braille/canute-scientific-learn/), where you will find instructions for use, assembly and disassembly. It is currently only available in English, though the Canute Console manual (below) is relevant for software instructions, if out of date in places.
 
-Please note that non-English and Word file versions may be a version behind the original English plain text edition. You can read the latest source [English language manual as a plain text file](https://gitlab.com/Bristol-Braille/console-learn/-/raw/main/manuals-sources/en-canute-console-manual.md?ref_type=heads).
-
+The Canute Console manual is available in English, German, Dutch and Brazilian Portuguese. Please refer to the manual included with you Canute Console or see the latest versions for each language online as [Word format manuals](https://gitlab.com/Bristol-Braille/console-learn/-/tree/main/manuals-word-files?ref_type=heads). Please note that non-English and Word file versions may be a version behind the original English plain text edition. You can read the latest source [English language manual as a plain text file](https://gitlab.com/Bristol-Braille/console-learn/-/raw/main/manuals-sources/en-canute-console-manual.md?ref_type=heads).
 
 ## Using your Canute 360
 
@@ -44,9 +43,9 @@ Can I upgrade my Canute 360 to if it is docked in the Canute Console?
 
 ## Distribution and returns
 
-* View the [Canute 360 Warranty](http://www.bristolbraille.org/warranty/2020-01-16_warranty_bristol_braille_cic_policy.doc)
+* View the [updated warranties policy](https://canute-scientific.bristolbraille.org/warranty.html)
 
-* Contact details for [Canute 360 distributors](http://bristolbraille.org/shop.htm)
+* Contact details for [Canute 360 distributors](https://bristolbraille.org/stockists/)
 
 * Read our [returns and refunds policy](https://bristolbraille.org/returns/)
 
